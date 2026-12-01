@@ -1,6 +1,6 @@
 # Backtest – v4.1-retroceso-4R
 
-Período: 2017-07-13 → 2026-11-27 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
+Período: 2017-07-13 → 2026-11-30 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
 
 ## Configuración actual
 
@@ -12,8 +12,8 @@ Período: 2017-07-13 → 2026-11-27 · Tickers con datos: 50 de 50 · Capital in
 | ganancia_prom_R | 1.58 |
 | perdida_prom_R | -0.98 |
 | profit_factor | 1.31 |
-| dias_prom_en_posicion | 14.16 |
-| retorno_total | 144.1% |
+| dias_prom_en_posicion | 14.17 |
+| retorno_total | 145.3% |
 | retorno_anual (CAGR) | 10.0% |
 | max_drawdown | -23.1% |
 | retorno/caida (MAR) | 0.43 |
@@ -34,22 +34,22 @@ Período: 2017-07-13 → 2026-11-27 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 5.4% | 7.6% |
+| 2026 | 5.9% | 8.3% |
 
 ## Variantes de riesgo por operación
 
 | Variante | operaciones | win_rate | r_promedio (expectancy) | retorno_anual (CAGR) | max_drawdown | exposicion_prom |
 |---|---|---|---|---|---|---|
-| efectivo en SPY: sí | 633 | 44.9% | 0.17 | 8.0% | -40.8% | 69.6% |
+| efectivo en SPY: sí | 633 | 44.9% | 0.17 | 8.1% | -40.8% | 69.6% |
 | riesgo 0.5% | 635 | 44.9% | 0.17 | 5.6% | -12.5% | 40.1% |
 | riesgo 1.0% | 633 | 44.9% | 0.17 | 10.0% | -23.1% | 69.6% |
-| riesgo 2.0% | 616 | 43.5% | 0.17 | 10.8% | -30.1% | 78.5% |
+| riesgo 2.0% | 616 | 43.5% | 0.18 | 10.9% | -30.1% | 78.5% |
 
 ## Resultado por motivo de salida
 
 | Motivo | Operaciones | R promedio |
 |---|---|---|
-| FIN PERÍODO | 5 | 0.34 |
+| FIN PERÍODO | 5 | 0.44 |
 | OBJETIVO | 15 | 3.93 |
 | OBJETIVO (gap) | 7 | 4.68 |
 | STOP | 212 | -1.07 |
@@ -62,11 +62,11 @@ Período: 2017-07-13 → 2026-11-27 · Tickers con datos: 50 de 50 · Capital in
 |---|---|---|---|---|
 | China | 12 | 42% | 0.38 | 955 |
 | Consumo | 131 | 38% | 0.04 | -1,007 |
-| Energía / Industria | 63 | 41% | 0.11 | 1,485 |
+| Energía / Industria | 63 | 41% | 0.11 | 1,509 |
 | Financieras | 85 | 47% | 0.14 | 1,770 |
 | Latam / Brasil | 86 | 43% | 0.17 | 1,363 |
-| Salud | 70 | 54% | 0.30 | 2,846 |
-| Tecnología | 186 | 47% | 0.23 | 6,969 |
+| Salud | 70 | 54% | 0.30 | 2,868 |
+| Tecnología | 186 | 47% | 0.23 | 7,045 |
 
 ## Últimas 10 operaciones
 
@@ -77,8 +77,8 @@ Período: 2017-07-13 → 2026-11-27 · Tickers con datos: 50 de 50 · Capital in
 | TSM      | Tecnología          | 2026-10-20      |          416.29  |       391.409  |   515.813  |    10.1713 | 2026-11-05     |        379.75   | STOP (gap)      |     12 |   -383.8  |        -1.52 |
 | JNJ      | Salud               | 2026-10-15      |          257.11  |       244.952  |   305.74   |    20.6798 | 2026-11-12     |        283.52   | TIEMPO          |     20 |    529.38 |         2.11 |
 | AMD      | Tecnología          | 2026-11-05      |          452.5   |       390.1    |   702.098  |     3.8793 | 2026-11-25     |        382.89   | STOP (gap)      |     14 |   -274.9  |        -1.14 |
-| AMZN     | Tecnología          | 2026-11-03      |          248.59  |       233.192  |   310.181  |    16.0088 | 2026-11-27     |        254.12   | FIN PERÍODO     |     17 |     76.46 |         0.31 |
-| XOM      | Energía / Industria | 2026-11-09      |          162.792 |       153.313  |   200.712  |    26.089  | 2026-11-27     |        160.18   | FIN PERÍODO     |     13 |    -80.8  |        -0.33 |
-| CVX      | Energía / Industria | 2026-11-11      |          212.32  |       201.613  |   255.147  |    23.2799 | 2026-11-27     |        212.45   | FIN PERÍODO     |     11 |    -11.81 |        -0.05 |
-| MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-11-27     |        141.32   | FIN PERÍODO     |      3 |    167.34 |         0.7  |
-| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-11-27     |         59.14   | FIN PERÍODO     |      1 |    255.04 |         1.07 |
+| AMZN     | Tecnología          | 2026-11-03      |          248.59  |       233.192  |   310.181  |    16.0088 | 2026-11-30     |        258.74   | FIN PERÍODO     |     18 |    150.31 |         0.61 |
+| XOM      | Energía / Industria | 2026-11-09      |          162.792 |       153.313  |   200.712  |    26.089  | 2026-11-30     |        161.5    | FIN PERÍODO     |     14 |    -46.41 |        -0.19 |
+| CVX      | Energía / Industria | 2026-11-11      |          212.32  |       201.613  |   255.147  |    23.2799 | 2026-11-30     |        211.99   | FIN PERÍODO     |     12 |    -22.5  |        -0.09 |
+| MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-11-30     |        142.16   | FIN PERÍODO     |      4 |    189.7  |         0.79 |
+| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-11-30     |         59.16   | FIN PERÍODO     |      2 |    256.48 |         1.07 |
