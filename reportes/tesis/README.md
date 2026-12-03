@@ -6,28 +6,28 @@ Cada compra del agente, documentada el día de la decisión y seguida hasta el c
 
 | Decisión | Acción | Estado | Resultado | Veredicto |
 |---|---|---|---|---|
-| 24/11/2026 | [PANW](momentum/2026-11-24_PANW.md) | ABIERTA | +17,3% | ✔ firme: sigue entre las primeras. |
-| 24/11/2026 | [DOCU](momentum/2026-11-24_DOCU.md) | ABIERTA | -2,3% | ◐ en zona de margen (puesto #6): se queda, pero perdió fuerza. |
-| 24/11/2026 | [COP](momentum/2026-11-24_COP.md) | ABIERTA | +4,5% | ◐ en zona de margen (puesto #7): se queda, pero perdió fuerza. |
+| 24/11/2026 | [PANW](momentum/2026-11-24_PANW.md) | ABIERTA | +19,3% | ✔ firme: sigue entre las primeras. |
+| 24/11/2026 | [DOCU](momentum/2026-11-24_DOCU.md) | ABIERTA | +1,8% | ◐ en zona de margen (puesto #8): se queda, pero perdió fuerza. |
+| 24/11/2026 | [COP](momentum/2026-11-24_COP.md) | ABIERTA | +5,0% | ⚠ cayó al puesto #15: si sigue así, sale en la próxima revisión. |
 | 26/10/2026 | [MRK](momentum/2026-10-26_MRK.md) | CERRADA | +1,1% | ✔ Tesis cumplida: ganó y le ganó a SPY. |
-| 25/09/2026 | [MRNA](momentum/2026-09-25_MRNA.md) | ABIERTA | +22,2% | ✔ firme: sigue entre las primeras. |
+| 25/09/2026 | [MRNA](momentum/2026-09-25_MRNA.md) | ABIERTA | +29,5% | ✔ firme: sigue entre las primeras. |
 | 25/09/2026 | [DELL](momentum/2026-09-25_DELL.md) | CERRADA | -51,6% | ✘ Tesis fallida: perdió plata. |
 | 25/09/2026 | [AMD](momentum/2026-09-25_AMD.md) | CERRADA | -38,9% | ✘ Tesis fallida: perdió plata. |
-| 25/09/2026 | [CRWD](momentum/2026-09-25_CRWD.md) | ABIERTA | -6,4% | ✔ firme: sigue entre las primeras. |
+| 25/09/2026 | [CRWD](momentum/2026-09-25_CRWD.md) | ABIERTA | -3,9% | ✔ firme: sigue entre las primeras. |
 | 25/09/2026 | [SCCO](momentum/2026-09-25_SCCO.md) | CERRADA | -3,7% | ✘ Tesis fallida: perdió plata. |
 
 ## Swing
 
 | Decisión | Acción | Estado | Resultado | Veredicto |
 |---|---|---|---|---|
-| 23/11/2026 | [MSFT](swing/2026-11-23_MSFT.md) | ABIERTA | -3,0% (-0,43R) | ⚠ cerró debajo de la media de 50. |
-| 20/11/2026 | [MRK](swing/2026-11-20_MRK.md) | ABIERTA | +4,8% (0,72R) | ⚠ cerró debajo de la media de 50. |
-| 10/11/2026 | [CVX](swing/2026-11-10_CVX.md) | ABIERTA | +0,6% (0,12R) | ⚠ cerró debajo de la media de 50. |
+| 23/11/2026 | [MSFT](swing/2026-11-23_MSFT.md) | ABIERTA | -2,8% (-0,40R) | ⚠ cerró debajo de la media de 50. |
+| 20/11/2026 | [MRK](swing/2026-11-20_MRK.md) | ABIERTA | +6,0% (0,90R) | ⚠ cerró debajo de la media de 50. |
+| 10/11/2026 | [CVX](swing/2026-11-10_CVX.md) | ABIERTA | +1,6% (0,31R) | en curso, sin alertas. |
 | 06/11/2026 | [AMD](swing/2026-11-06_AMD.md) | CERRADA | -15,5% (-1,02R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
-| 06/11/2026 | [XOM](swing/2026-11-06_XOM.md) | ABIERTA | -1,0% (-0,18R) | ⚠ cerró debajo de la media de 50. |
+| 06/11/2026 | [XOM](swing/2026-11-06_XOM.md) | ABIERTA | -0,5% (-0,08R) | ⚠ cerró debajo de la media de 50. |
 | 04/11/2026 | [CSCO](swing/2026-11-04_CSCO.md) | CERRADA | -6,3% (-1,05R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 03/11/2026 | [AMD](swing/2026-11-03_AMD.md) | CERRADA | -12,6% (-1,02R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
-| 02/11/2026 | [AMZN](swing/2026-11-02_AMZN.md) | ABIERTA | +5,6% (0,90R) | en curso, sin alertas. |
+| 02/11/2026 | [AMZN](swing/2026-11-02_AMZN.md) | CERRADA | +5,6% (0,85R) | ◐ No se materializó a tiempo: se vendió por plazo con 0,85R (a favor). |
 | 30/10/2026 | [PBR](swing/2026-10-30_PBR.md) | CERRADA | -8,6% (-1,03R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 23/10/2026 | [TSM](swing/2026-10-23_TSM.md) | CERRADA | -6,1% (-1,05R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 19/10/2026 | [INTC](swing/2026-10-19_INTC.md) | CERRADA | -24,7% (-1,94R) | ✘ Tesis invalidada: tocó el stop (abrió debajo, con un salto). |
