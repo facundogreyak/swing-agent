@@ -2,255 +2,255 @@
 Parámetros registrados -> versión 13e0e78b (v4.1-retroceso-4R)
 
 Descargando precios...
-  SPY        OK         5 velas
+  SPY        OK         4 velas
   SPY.BA     OK         1173 velas
-  AAPL       OK         5 velas
-  AAPL.BA    OK         5 velas
-  MSFT       OK         5 velas
-  MSFT.BA    OK         5 velas
-  GOOGL      OK         5 velas
-  GOOGL.BA   OK         5 velas
-  AMZN       OK         5 velas
+  AAPL       OK         4 velas
+  AAPL.BA    OK         4 velas
+  MSFT       OK         4 velas
+  MSFT.BA    OK         4 velas
+  GOOGL      OK         4 velas
+  GOOGL.BA   OK         4 velas
+  AMZN       OK         4 velas
   AMZN.BA    OK         1640 velas
-  NVDA       OK         5 velas
+  NVDA       OK         4 velas
   NVDA.BA    OK         1640 velas
-  META       OK         5 velas
+  META       OK         4 velas
   META.BA    OK         1 velas
-  TSLA       OK         5 velas
+  TSLA       OK         4 velas
   TSLA.BA    OK         1640 velas
-  AVGO       OK         5 velas
+  AVGO       OK         4 velas
   AVGO.BA    OK         1 velas
-  ORCL       OK         5 velas
-  ORCL.BA    OK         5 velas
-  ADBE       OK         5 velas
+  ORCL       OK         4 velas
+  ORCL.BA    OK         4 velas
+  ADBE       OK         4 velas
   ADBE.BA    OK         1640 velas
-  CRM        OK         5 velas
+  CRM        OK         4 velas
   CRM.BA     OK         1639 velas
-  AMD        OK         5 velas
+  AMD        OK         4 velas
   AMD.BA     OK         1486 velas
-  INTC       OK         5 velas
-  INTC.BA    OK         5 velas
-  QCOM       OK         5 velas
-  QCOM.BA    OK         5 velas
-  CSCO       OK         5 velas
-  CSCO.BA    OK         5 velas
-  IBM        OK         5 velas
-  IBM.BA     OK         5 velas
-  TSM        OK         5 velas
-  TSM.BA     OK         5 velas
-  NFLX       OK         5 velas
+  INTC       OK         4 velas
+  INTC.BA    OK         4 velas
+  QCOM       OK         4 velas
+  QCOM.BA    OK         4 velas
+  CSCO       OK         4 velas
+  CSCO.BA    OK         4 velas
+  IBM        OK         4 velas
+  IBM.BA     OK         4 velas
+  TSM        OK         4 velas
+  TSM.BA     OK         4 velas
+  NFLX       OK         4 velas
   NFLX.BA    OK         1640 velas
   UBER       OK         1903 velas
   UBER.BA    OK         1063 velas
-  PYPL       OK         5 velas
+  PYPL       OK         4 velas
   PYPL.BA    OK         1867 velas
-  MELI       OK         5 velas
-  MELI.BA    OK         5 velas
-  GLOB       OK         5 velas
+  MELI       OK         4 velas
+  MELI.BA    OK         4 velas
+  GLOB       OK         4 velas
   GLOB.BA    OK         1095 velas
   NU         OK         1251 velas
   NU.BA      OK         661 velas
   VIST       OK         1850 velas
   VIST.BA    OK         1 velas
-  PBR        OK         5 velas
+  PBR        OK         4 velas
   PBR.BA     OK         1 velas
-  VALE       OK         5 velas
-  VALE.BA    OK         5 velas
-  JPM        OK         5 velas
-  JPM.BA     OK         5 velas
-  BAC        OK         5 velas
+  VALE       OK         4 velas
+  VALE.BA    OK         4 velas
+  JPM        OK         4 velas
+  JPM.BA     OK         4 velas
+  BAC        OK         4 velas
   BAC.BA     OK         1 velas
-  C          OK         5 velas
-  C.BA       OK         5 velas
-  V          OK         5 velas
+  C          OK         4 velas
+  C.BA       OK         4 velas
+  V          OK         4 velas
   V.BA       OK         1565 velas
-  BRK-B      OK         5 velas
+  BRK-B      OK         4 velas
   BRKB.BA    OK         1403 velas
   COIN       OK         1418 velas
   COIN.BA    OK         1 velas
-  MSTR       OK         5 velas
+  MSTR       OK         4 velas
   MSTR.BA    OK         1064 velas
-  KO         OK         5 velas
-  KO.BA      OK         5 velas
-  PEP        OK         5 velas
-  PEP.BA     OK         5 velas
-  PG         OK         5 velas
-  PG.BA      OK         5 velas
-  MCD        OK         5 velas
-  MCD.BA     OK         5 velas
-  WMT        OK         5 velas
-  WMT.BA     OK         5 velas
-  HD         OK         5 velas
-  HD.BA      OK         5 velas
-  NKE        OK         5 velas
-  NKE.BA     OK         5 velas
-  DIS        OK         5 velas
-  DISN.BA    OK         5 velas
-  JNJ        OK         5 velas
-  JNJ.BA     OK         5 velas
-  PFE        OK         5 velas
-  PFE.BA     OK         5 velas
-  MRK        OK         5 velas
-  MRK.BA     OK         5 velas
-  LLY        OK         5 velas
-  LLY.BA     OK         5 velas
-  XOM        OK         5 velas
-  XOM.BA     OK         5 velas
-  CVX        OK         5 velas
-  CVX.BA     OK         5 velas
-  CAT        OK         5 velas
-  CAT.BA     OK         5 velas
-  BA         OK         5 velas
-  BA.BA      OK         5 velas
-  BABA       OK         5 velas
+  KO         OK         4 velas
+  KO.BA      OK         4 velas
+  PEP        OK         4 velas
+  PEP.BA     OK         4 velas
+  PG         OK         4 velas
+  PG.BA      OK         4 velas
+  MCD        OK         4 velas
+  MCD.BA     OK         4 velas
+  WMT        OK         4 velas
+  WMT.BA     OK         4 velas
+  HD         OK         4 velas
+  HD.BA      OK         4 velas
+  NKE        OK         4 velas
+  NKE.BA     OK         4 velas
+  DIS        OK         4 velas
+  DISN.BA    OK         4 velas
+  JNJ        OK         4 velas
+  JNJ.BA     OK         4 velas
+  PFE        OK         4 velas
+  PFE.BA     OK         4 velas
+  MRK        OK         4 velas
+  MRK.BA     OK         4 velas
+  LLY        OK         4 velas
+  LLY.BA     OK         4 velas
+  XOM        OK         4 velas
+  XOM.BA     OK         4 velas
+  CVX        OK         4 velas
+  CVX.BA     OK         4 velas
+  CAT        OK         4 velas
+  CAT.BA     OK         4 velas
+  BA         OK         4 velas
+  BA.BA      OK         4 velas
+  BABA       OK         4 velas
   BABA.BA    OK         1640 velas
-  AAL        OK         5 velas
+  AAL        OK         4 velas
   AAL.BA     OK         1 velas
-  ABBV       OK         5 velas
+  ABBV       OK         4 velas
   ABBV.BA    OK         1090 velas
   ABNB       OK         1502 velas
   ABNB.BA    OK         1064 velas
-  ABT        OK         5 velas
-  ABT.BA     OK         5 velas
-  ACN        OK         5 velas
+  ABT        OK         4 velas
+  ABT.BA     OK         4 velas
+  ACN        OK         4 velas
   ACN.BA     OK         649 velas
-  ADI        OK         5 velas
-  ADI.BA     OK         5 velas
-  ADP        OK         5 velas
-  ADP.BA     OK         5 velas
-  AEM        OK         5 velas
+  ADI        OK         4 velas
+  ADI.BA     OK         4 velas
+  ADP        OK         4 velas
+  ADP.BA     OK         4 velas
+  AEM        OK         4 velas
   AEM.BA     OK         1474 velas
-  AIG        OK         5 velas
-  AIG.BA     OK         5 velas
-  AMAT       OK         5 velas
-  AMAT.BA    OK         5 velas
-  AMGN       OK         5 velas
-  AMGN.BA    OK         5 velas
-  AMX        OK         5 velas
+  AIG        OK         4 velas
+  AIG.BA     OK         4 velas
+  AMAT       OK         4 velas
+  AMAT.BA    OK         4 velas
+  AMGN       OK         4 velas
+  AMGN.BA    OK         4 velas
+  AMX        OK         4 velas
   AMX.BA     OK         5 velas
-  ANET       OK         5 velas
+  ANET       OK         4 velas
   ANET.BA    OK         137 velas
-  ARCO       OK         5 velas
+  ARCO       OK         4 velas
   ARCO.BA    OK         1640 velas
   ARM        OK         809 velas
   ARM.BA     OK         1 velas
-  ASML       OK         5 velas
+  ASML       OK         4 velas
   ASML.BA    OK         379 velas
-  AXP        OK         5 velas
-  AXP.BA     OK         5 velas
-  AZN        OK         5 velas
-  AZN.BA     OK         5 velas
-  B          OK         5 velas
+  AXP        OK         4 velas
+  AXP.BA     OK         4 velas
+  AZN        OK         4 velas
+  AZN.BA     OK         4 velas
+  B          OK         4 velas
   B.BA       OK         384 velas
-  BBD        OK         5 velas
-  BBD.BA     OK         5 velas
-  BHP        OK         5 velas
-  BHP.BA     OK         5 velas
-  BIDU       OK         5 velas
+  BBD        OK         4 velas
+  BBD.BA     OK         4 velas
+  BHP        OK         4 velas
+  BHP.BA     OK         4 velas
+  BIDU       OK         4 velas
   BIDU.BA    OK         1639 velas
-  BKNG       OK         5 velas
+  BKNG       OK         4 velas
   BKNG.BA    OK         607 velas
-  BKR        OK         5 velas
+  BKR        OK         4 velas
   BKR.BA     OK         1 velas
-  BMY        OK         5 velas
-  BMY.BA     OK         5 velas
-  BP         OK         5 velas
-  BP.BA      OK         5 velas
-  BX         OK         5 velas
+  BMY        OK         4 velas
+  BMY.BA     OK         4 velas
+  BP         OK         4 velas
+  BP.BA      OK         4 velas
+  BX         OK         4 velas
   BX.BA      OK         213 velas
   CAAP       OK         2222 velas
   CAAP.BA    OK         1 velas
-  CAH        OK         5 velas
-  CAH.BA     OK         5 velas
-  CCL        OK         5 velas
+  CAH        OK         4 velas
+  CAH.BA     OK         4 velas
+  CCL        OK         4 velas
   CCL.BA     OK         623 velas
   CEG        OK         1224 velas
   CEG.BA     OK         381 velas
-  CL         OK         5 velas
-  CL.BA      OK         5 velas
-  COP        OK         5 velas
+  CL         OK         4 velas
+  CL.BA      OK         4 velas
+  COP        OK         4 velas
   COP.BA     OK         136 velas
-  COST       OK         5 velas
-  COST.BA    OK         5 velas
+  COST       OK         4 velas
+  COST.BA    OK         4 velas
   CRWD       OK         1881 velas
   CRWD.BA    OK         137 velas
-  CVS        OK         5 velas
+  CVS        OK         4 velas
   CVS.BA     OK         650 velas
-  DAL        OK         5 velas
+  DAL        OK         4 velas
   DAL.BA     OK         647 velas
-  DE         OK         5 velas
-  DE.BA      OK         5 velas
-  DELL       OK         5 velas
+  DE         OK         4 velas
+  DE.BA      OK         4 velas
+  DELL       OK         4 velas
   DELL.BA    OK         63 velas
-  DHR        OK         5 velas
+  DHR        OK         4 velas
   DHR.BA     OK         1 velas
   DOCU       OK         2163 velas
   DOCU.BA    OK         1 velas
   EA         OK         1 velas
   EA.BA      OK         1 velas
-  EBAY       OK         5 velas
-  EBAY.BA    OK         5 velas
-  ETSY       OK         5 velas
+  EBAY       OK         4 velas
+  EBAY.BA    OK         4 velas
+  ETSY       OK         4 velas
   ETSY.BA    OK         1 velas
-  F          OK         5 velas
+  F          OK         4 velas
   F.BA       OK         1064 velas
-  FCX        OK         5 velas
-  FCX.BA     OK         5 velas
-  FDX        OK         5 velas
-  FDX.BA     OK         5 velas
-  FSLR       OK         5 velas
-  FSLR.BA    OK         5 velas
-  GE         OK         5 velas
-  GE.BA      OK         5 velas
+  FCX        OK         4 velas
+  FCX.BA     OK         4 velas
+  FDX        OK         4 velas
+  FDX.BA     OK         4 velas
+  FSLR       OK         4 velas
+  FSLR.BA    OK         4 velas
+  GE         OK         4 velas
+  GE.BA      OK         4 velas
   GEV        OK         675 velas
   GEV.BA     OK         63 velas
-  GGB        OK         5 velas
+  GGB        OK         4 velas
   GGB.BA     OK         1639 velas
-  GILD       OK         5 velas
+  GILD       OK         4 velas
   GILD.BA    OK         1640 velas
-  GLW        OK         5 velas
-  GLW.BA     OK         5 velas
-  GM         OK         5 velas
+  GLW        OK         4 velas
+  GLW.BA     OK         4 velas
+  GM         OK         4 velas
   GM.BA      OK         1 velas
-  GS         OK         5 velas
+  GS         OK         4 velas
   GS.BA      OK         1869 velas
-  HAL        OK         5 velas
+  HAL        OK         4 velas
   HAL.BA     OK         1 velas
-  HMC        OK         5 velas
-  HMC.BA     OK         5 velas
-  HON        OK         5 velas
-  HON.BA     OK         5 velas
+  HMC        OK         4 velas
+  HMC.BA     OK         4 velas
+  HON        OK         4 velas
+  HON.BA     OK         4 velas
   HOOD       OK         1344 velas
   HOOD.BA    OK         259 velas
-  HPQ        OK         5 velas
-  HPQ.BA     OK         5 velas
-  HSBC       OK         5 velas
-  HSBC.BA    OK         5 velas
-  IBKR       OK         5 velas
+  HPQ        OK         4 velas
+  HPQ.BA     OK         4 velas
+  HSBC       OK         4 velas
+  HSBC.BA    OK         4 velas
+  IBKR       OK         4 velas
   IBKR.BA    OK         62 velas
-  INFY       OK         5 velas
-  INFY.BA    OK         5 velas
-  ISRG       OK         5 velas
+  INFY       OK         4 velas
+  INFY.BA    OK         4 velas
+  ISRG       OK         4 velas
   ISRG.BA    OK         1 velas
-  ITUB       OK         5 velas
+  ITUB       OK         4 velas
   ITUB.BA    OK         1808 velas
-  JD         OK         5 velas
+  JD         OK         4 velas
   JD.BA      OK         1639 velas
-  KLAC       OK         5 velas
+  KLAC       OK         4 velas
   KLAC.BA    OK         63 velas
-  KMB        OK         5 velas
-  KMB.BA     OK         5 velas
-  LIN        OK         5 velas
+  KMB        OK         4 velas
+  KMB.BA     OK         4 velas
+  LIN        OK         4 velas
   LIN.BA     OK         62 velas
-  LMT        OK         5 velas
-  LMT.BA     OK         5 velas
-  LRCX       OK         5 velas
+  LMT        OK         4 velas
+  LMT.BA     OK         4 velas
+  LRCX       OK         4 velas
   LRCX.BA    OK         1 velas
-  LVS        OK         5 velas
-  LVS.BA     OK         5 velas
-  MA         OK         5 velas
+  LVS        OK         4 velas
+  LVS.BA     OK         4 velas
+  MA         OK         4 velas
   MA.BA      OK         1 velas
-  MDLZ       OK         5 velas$SCHW.BA: possibly delisted; no timezone found
+  MDLZ       OK         4 velas$SCHW.BA: possibly delisted; no timezone found
 
 1 Failed download:
 ['SCHW.BA']: possibly delisted; no timezone found
@@ -260,41 +260,41 @@ $BA.C.BA: possibly delisted; no timezone found
 ['BA.C.BA']: possibly delisted; no timezone found
 
   MDLZ.BA    OK         649 velas
-  MDT        OK         5 velas
-  MDT.BA     OK         5 velas
-  MMM        OK         5 velas
-  MMM.BA     OK         5 velas
-  MO         OK         5 velas
-  MO.BA      OK         5 velas
+  MDT        OK         4 velas
+  MDT.BA     OK         4 velas
+  MMM        OK         4 velas
+  MMM.BA     OK         4 velas
+  MO         OK         4 velas
+  MO.BA      OK         4 velas
   MRNA       OK         2008 velas
   MRNA.BA    OK         631 velas
-  MRVL       OK         5 velas
+  MRVL       OK         4 velas
   MRVL.BA    OK         662 velas
-  MS         OK         5 velas
+  MS         OK         4 velas
   MS.BA      OK         63 velas
-  MU         OK         5 velas
+  MU         OK         4 velas
   MU.BA      OK         1060 velas
-  NEE        OK         5 velas
+  NEE        OK         4 velas
   NEE.BA     OK         136 velas
-  NEM        OK         5 velas
-  NEM.BA     OK         5 velas
+  NEM        OK         4 velas
+  NEM.BA     OK         4 velas
   NIO        OK         2068 velas
   NIO.BA     OK         1 velas
-  NOW        OK         5 velas
+  NOW        OK         4 velas
   NOW.BA     OK         376 velas
-  NTES       OK         5 velas
+  NTES       OK         4 velas
   NTES.BA    OK         1 velas
-  NUE        OK         5 velas
-  NUE.BA     OK         5 velas
-  NVO        OK         5 velas
+  NUE        OK         4 velas
+  NUE.BA     OK         4 velas
+  NVO        OK         4 velas
   NVO.BA     OK         133 velas
-  NVS        OK         5 velas
-  NVS.BA     OK         5 velas
-  OXY        OK         5 velas
+  NVS        OK         4 velas
+  NVS.BA     OK         4 velas
+  OXY        OK         4 velas
   OXY.BA     OK         1064 velas
-  PANW       OK         5 velas
+  PANW       OK         4 velas
   PANW.BA    OK         1059 velas
-  PAAS       OK         5 velas
+  PAAS       OK         4 velas
   PAAS.BA    OK         1404 velas
   PAGS       OK         2228 velas
   PAGS.BA    OK         1 velas
@@ -304,86 +304,86 @@ $BA.C.BA: possibly delisted; no timezone found
   PINS.BA    OK         558 velas
   PLTR       OK         1552 velas
   PLTR.BA    OK         658 velas
-  PM         OK         5 velas
+  PM         OK         4 velas
   PM.BA      OK         623 velas
-  RACE       OK         5 velas
+  RACE       OK         4 velas
   RACE.BA    OK         649 velas
   RBLX       OK         1442 velas
   RBLX.BA    OK         1064 velas
-  RIO        OK         5 velas
-  RIO.BA     OK         5 velas
+  RIO        OK         4 velas
+  RIO.BA     OK         4 velas
   ROKU       OK         2 velas
   ROKU.BA    OK         632 velas
-  RTX        OK         5 velas
-  RTX.BA     OK         5 velas
-  SAP        OK         5 velas
-  SAP.BA     OK         5 velas
-  SBUX       OK         5 velas
-  SBUX.BA    OK         5 velas
-  SCCO       OK         5 velas
-  SCCO.BA    OK         5 velas
-  SCHW       OK         5 velas
+  RTX        OK         4 velas
+  RTX.BA     OK         4 velas
+  SAP        OK         4 velas
+  SAP.BA     OK         4 velas
+  SBUX       OK         4 velas
+  SBUX.BA    OK         4 velas
+  SCCO       OK         4 velas
+  SCCO.BA    OK         4 velas
+  SCHW       OK         4 velas
   SCHW.BA    SIN DATOS  0 velas
   SE         OK         2292 velas
   SE.BA      OK         1 velas
-  SHEL       OK         5 velas
-  SHEL.BA    OK         5 velas
-  SHOP       OK         5 velas
+  SHEL       OK         4 velas
+  SHEL.BA    OK         4 velas
+  SHOP       OK         4 velas
   SHOP.BA    OK         1 velas
-  SLB        OK         5 velas
-  SLB.BA     OK         5 velas
+  SLB        OK         4 velas
+  SLB.BA     OK         4 velas
   SNAP       OK         2454 velas
   SNAP.BA    OK         1665 velas
   SNOW       OK         1562 velas
   SNOW.BA    OK         1 velas
-  SONY       OK         5 velas
-  SONY.BA    OK         5 velas
-  SPGI       OK         5 velas
+  SONY       OK         4 velas
+  SONY.BA    OK         4 velas
+  SPGI       OK         4 velas
   SPGI.BA    OK         904 velas
   SPOT       OK         2181 velas
   SPOT.BA    OK         1401 velas
   STNE       OK         2037 velas
   STNE.BA    OK         657 velas
-  T          OK         5 velas
-  T.BA       OK         5 velas
-  TGT        OK         5 velas
+  T          OK         4 velas
+  T.BA       OK         4 velas
+  TGT        OK         4 velas
   TGT.BA     OK         1615 velas
-  TM         OK         5 velas
-  TM.BA      OK         5 velas
-  TMO        OK         5 velas
+  TM         OK         4 velas
+  TM.BA      OK         4 velas
+  TMO        OK         4 velas
   TMO.BA     OK         1594 velas
-  TMUS       OK         5 velas
+  TMUS       OK         4 velas
   TMUS.BA    OK         532 velas
-  TTE        OK         5 velas
-  TTE.BA     OK         5 velas
-  TXN        OK         5 velas
-  TXN.BA     OK         5 velas
-  UAL        OK         5 velas
+  TTE        OK         4 velas
+  TTE.BA     OK         4 velas
+  TXN        OK         4 velas
+  TXN.BA     OK         4 velas
+  UAL        OK         4 velas
   UAL.BA     OK         1049 velas
-  UNH        OK         5 velas
+  UNH        OK         4 velas
   UNH.BA     OK         1 velas
-  UNP        OK         5 velas
+  UNP        OK         4 velas
   UNP.BA     OK         1 velas
   UPST       OK         1498 velas
   UPST.BA    OK         1064 velas
-  USB        OK         5 velas
-  USB.BA     OK         6 velas
-  VZ         OK         5 velas
-  VZ.BA      OK         5 velas
-  WFC        OK         5 velas
-  WFC.BA     OK         5 velas
+  USB        OK         4 velas
+  USB.BA     OK         4 velas
+  VZ         OK         4 velas
+  VZ.BA      OK         4 velas
+  WFC        OK         4 velas
+  WFC.BA     OK         4 velas
   XP         OK         1754 velas
   XP.BA      OK         1 velas
   XPEV       OK         1575 velas
   XPEV.BA    OK         380 velas
   ZM         OK         1918 velas
   ZM.BA      OK         1 velas
-  TEN        OK         5 velas
+  TEN        OK         4 velas
   TEN.BA     OK         1 velas
-  TXR        OK         5 velas
-  TXR.BA     OK         5 velas
+  TXR        OK         4 velas
+  TXR.BA     OK         4 velas
   BA.C.BA    SIN DATOS  0 velas
-  BA-C.BA    OK         5 velas
+  BA-C.BA    OK         4 velas
 
 Resumen de la base:
   AAL         2562 velas  2016-09-26 -> 2026-12-03
@@ -415,7 +415,7 @@ Resumen de la base:
   AMGN        2562 velas  2016-09-26 -> 2026-12-03
   AMGN.BA     2490 velas  2016-09-27 -> 2026-12-03
   AMX         2562 velas  2016-09-26 -> 2026-12-03
-  AMX.BA      2488 velas  2016-09-27 -> 2026-12-02
+  AMX.BA      2489 velas  2016-09-27 -> 2026-12-03
   AMZN        2562 velas  2016-09-26 -> 2026-12-03
   AMZN.BA     1645 velas  2020-03-12 -> 2026-12-03
   ANET        2562 velas  2016-09-26 -> 2026-12-03
@@ -761,11 +761,11 @@ Resumen de la base:
   ZM.BA         46 velas  2026-09-24 -> 2026-12-03  <-- revisar
 
 === 2a. Paper trading swing ===
-  2026-12-02: {'MANTENER': 4, 'NO_OPERAR': 45, 'VENDER': 1} · cartera USD 9,986.72
+  2026-12-03: {'MANTENER': 4, 'NO_OPERAR': 46} · cartera USD 9,910.03
 Paper trading actualizado.
 
 === 2b. Paper trading momentum ===
-  2026-12-02: seguimiento · cartera USD 8,981.80 · posiciones 5
+  2026-12-03: seguimiento · cartera USD 9,313.66 · posiciones 5
 Momentum: paper trading actualizado.
 
 === 3a. Backtest y calibración swing ===
@@ -805,7 +805,7 @@ Período: 2017-07-13 → 2026-12-03 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 5.9% | 9.3% |
+| 2026 | 5.9% | 9.2% |
 
 ## Variantes de riesgo por operación
 
@@ -831,8 +831,8 @@ Configuración actual: entrada=retroceso, objetivo_r=4.0, max_dias_en_posicion=2
 | ruptura_20 |            5 |                     20 | sí               |              345 |                         0.2  | 8.4%                      | -18.3%            |                     0.46 |                          0.14 | 9.4%                       | -18.4%             |                      0.51 | 19.9%                   |
 | ruptura_55 |            3 |                     40 | no               |              290 |                         0.22 | 8.2%                      | -19.1%            |                     0.43 |                          0.06 | 3.1%                       | -20.6%             |                      0.15 | 19.9%                   |
 | ruptura_55 |            5 |                     40 | no               |              259 |                         0.21 | 8.0%                      | -18.9%            |                     0.43 |                          0.16 | 6.3%                       | -21.7%             |                      0.29 | 19.9%                   |
-| ruptura_55 |            5 |                     40 | sí               |              230 |                         0.22 | 8.2%                      | -20.6%            |                     0.4  |                          0.09 | 3.1%                       | -21.7%             |                      0.15 | 19.9%                   |
-| retroceso  |            3 |                     40 | no               |              272 |                         0.22 | 8.3%                      | -21.3%            |                     0.39 |                          0.15 | 9.0%                       | -18.4%             |                      0.49 | 19.9%                   |
+| ruptura_55 |            5 |                     40 | sí               |              230 |                         0.22 | 8.2%                      | -20.6%            |                     0.4  |                          0.09 | 3.2%                       | -21.7%             |                      0.15 | 19.9%                   |
+| retroceso  |            3 |                     40 | no               |              272 |                         0.22 | 8.3%                      | -21.3%            |                     0.39 |                          0.15 | 9.1%                       | -18.4%             |                      0.49 | 19.9%                   |
 | ruptura_20 |            5 |                     40 | no               |              275 |                         0.29 | 10.6%                     | -27.3%            |                     0.39 |                          0.23 | 7.9%                       | -22.4%             |                      0.35 | 19.9%                   |
 | ruptura_55 |            5 |                     20 | sí               |              326 |                         0.17 | 6.9%                      | -19.1%            |                     0.36 |                          0.06 | 4.7%                       | -17.5%             |                      0.27 | 19.9%                   |
 | retroceso  |            5 |                     40 | no               |              250 |                         0.22 | 7.9%                      | -22.3%            |                     0.35 |                          0.2  | 8.6%                       | -17.1%             |                      0.5  | 19.9%                   |
@@ -847,7 +847,7 @@ Elegida solo con datos dentro de muestra; las columnas 'fuera' muestran cómo le
 |---|---|---|---|---|---|---|
 | ruptura_20 | objetivo_r=5.0, max_dias_en_posicion=20, filtro_mercado=sí | 8.4% | -18.3% | 9.4% | -18.4% | 19.9% |
 | ruptura_55 | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.2% | -19.1% | 3.1% | -20.6% | 19.9% |
-| retroceso | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.3% | -21.3% | 9.0% | -18.4% | 19.9% |
+| retroceso | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.3% | -21.3% | 9.1% | -18.4% | 19.9% |
 
 Correlación de ranking dentro vs fuera de muestra (Spearman): **-0.03** (cerca de 1 = los parámetros que funcionaron antes siguieron funcionando después).
 
@@ -863,7 +863,7 @@ Período: 2017-10-06 → 2026-12-03 · 183 acciones · Parámetros: puntaje=mix,
 | retorno_anual (CAGR) | 41.5% |
 | max_drawdown | -51.7% |
 | retorno/caida (MAR) | 0.80 |
-| retorno_total | 2296.9% |
+| retorno_total | 2296.7% |
 | compras_por_anio | 20.97 |
 | aciertos | 57.3% |
 | retorno_prom_por_posicion | 30.8% |
@@ -889,7 +889,7 @@ Período: 2017-10-06 → 2026-12-03 · 183 acciones · Parámetros: puntaje=mix,
 | 2023 | 20.9% | 37.0% | 26.2% |
 | 2024 | 71.3% | 20.5% | 24.9% |
 | 2025 | 66.6% | 27.5% | 17.7% |
-| 2026 | 92.5% | 16.3% | 9.3% |
+| 2026 | 92.5% | 16.3% | 9.2% |
 
 ## Qué acciones aportaron (posiciones cerradas)
 
@@ -936,25 +936,25 @@ Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 | Máximo de 52 semanas | después | 5227 | 0.55% | 0.40% | 53% | +0.10% | 48% |
 
 === 4. CEDEARs en pesos ===
-CCL implícito (mediana de 180 CEDEARs): 1,749.40
+CCL implícito (mediana de 179 CEDEARs): 1,748.62
 estado
-normal                                175
-caro                                    4
-ratio o precio a revisar                3
-barato                                  1
+normal                                174
+ratio o precio a revisar                4
+caro                                    3
+barato                                  2
 precio en pesos viejo (2026-08-03)      1
 precio en pesos viejo (2026-11-11)      1
 precio en pesos viejo (2025-07-28)      1
-A revisar: BA-C (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar)
+A revisar: BA-C (ratio o precio a revisar), DISN (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar)
 
 === 4b. Tesis de inversión y revisión semanal ===
 Tesis: 0 nuevas · 63 en total (9 abiertas, 17 cerradas)
 
 === 4c. Tesis y revisiones en la web + PDF semanal ===
-Publicar: 11 páginas actualizadas en docs/
+Publicar: 10 páginas actualizadas en docs/
 
 === 5. Tablero ===
 Tablero generado: docs/index.html
 
 === 6. Alertas por mail ===
-Alertas: no se pudo enviar el mail: Connection unexpectedly closed
+Alertas: sin novedades hoy.

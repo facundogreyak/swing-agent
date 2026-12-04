@@ -9,7 +9,7 @@ Período: 2017-10-06 → 2026-12-03 · 183 acciones · Parámetros: puntaje=mix,
 | retorno_anual (CAGR) | 41.5% |
 | max_drawdown | -51.7% |
 | retorno/caida (MAR) | 0.80 |
-| retorno_total | 2296.9% |
+| retorno_total | 2296.7% |
 | compras_por_anio | 20.97 |
 | aciertos | 57.3% |
 | retorno_prom_por_posicion | 30.8% |
@@ -35,7 +35,7 @@ Período: 2017-10-06 → 2026-12-03 · 183 acciones · Parámetros: puntaje=mix,
 | 2023 | 20.9% | 37.0% | 26.2% |
 | 2024 | 71.3% | 20.5% | 24.9% |
 | 2025 | 66.6% | 27.5% | 17.7% |
-| 2026 | 92.5% | 16.3% | 9.3% |
+| 2026 | 92.5% | 16.3% | 9.2% |
 
 ## Qué acciones aportaron (posiciones cerradas)
 
@@ -78,7 +78,7 @@ Retorno anual promedio de todas las combinaciones que usan cada valor. 'Dentro' 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
 | 3 | 38.7% | 49.9% | -36.5% |
-| no | 41.3% | 39.1% | -44.2% |
+| no | 41.3% | 39.2% | -44.2% |
 
 **top_n** — impacto fuera de muestra: 8.7% (mejor dentro: 5, mejor fuera: 5)
 
@@ -88,7 +88,7 @@ Retorno anual promedio de todas las combinaciones que usan cada valor. 'Dentro' 
 | 5 | 46.2% | 49.2% | -42.7% |
 | 8 | 39.5% | 43.8% | -40.3% |
 
-**rebalanceo_dias** — impacto fuera de muestra: 3.7% (mejor dentro: 21, mejor fuera: 5)
+**rebalanceo_dias** — impacto fuera de muestra: 3.8% (mejor dentro: 21, mejor fuera: 5)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
