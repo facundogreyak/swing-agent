@@ -1,10 +1,10 @@
 cartera,ticker,fecha,estado,resultado,r,vs_spy,fecha_salida,archivo,nota
 swing,JPM,2026-09-24,CERRADA,-0.03991959268117318,-1.07,-0.034170166607560115,2026-10-01,tesis/swing/2026-09-24_JPM.md,✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado.
 swing,BAC,2026-09-24,CERRADA,-0.04374356242230515,-1.07,-0.03799413634869209,2026-10-01,tesis/swing/2026-09-24_BAC.md,✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado.
-momentum,MRNA,2026-09-25,ABIERTA,0.2603315657496206,,0.29829601403103223,,tesis/momentum/2026-09-25_MRNA.md,✔ firme: sigue entre las primeras.
+momentum,MRNA,2026-09-25,ABIERTA,0.29814760748067237,,0.35055856573623057,,tesis/momentum/2026-09-25_MRNA.md,✔ firme: sigue entre las primeras.
 momentum,DELL,2026-09-25,CERRADA,-0.5165,,-0.4317079580282105,2026-11-25,tesis/momentum/2026-09-25_DELL.md,✘ Tesis fallida: perdió plata.
 momentum,AMD,2026-09-25,CERRADA,-0.3891,,-0.30430795802821053,2026-11-25,tesis/momentum/2026-09-25_AMD.md,✘ Tesis fallida: perdió plata.
-momentum,CRWD,2026-09-25,ABIERTA,0.0912377771772428,,0.12920222545865445,,tesis/momentum/2026-09-25_CRWD.md,✔ firme: sigue entre las primeras.
+momentum,CRWD,2026-09-25,ABIERTA,0.07392229142498796,,0.12633324968054616,,tesis/momentum/2026-09-25_CRWD.md,✔ firme: sigue entre las primeras.
 momentum,SCCO,2026-09-25,CERRADA,-0.0371,,-0.03578556157667787,2026-10-27,tesis/momentum/2026-09-25_SCCO.md,✘ Tesis fallida: perdió plata.
 swing,V,2026-10-01,CERRADA,0.12922961605729988,3.9,0.1353549134094254,2026-10-20,tesis/swing/2026-10-01_V.md,✔ Tesis confirmada: llegó al objetivo.
 swing,BRK-B,2026-10-01,NO EJECUTADA,,,,,tesis/swing/2026-10-01_BRK-B.md,máximo por sector (Financieras)
@@ -45,20 +45,20 @@ swing,CRM,2026-11-04,NO EJECUTADA,,,,,tesis/swing/2026-11-04_CRM.md,máximo por 
 swing,QCOM,2026-11-04,NO EJECUTADA,,,,,tesis/swing/2026-11-04_QCOM.md,máximo por sector (Tecnología)
 swing,CSCO,2026-11-04,CERRADA,-0.06260552839038014,-1.05,-0.02256481542713662,2026-11-06,tesis/swing/2026-11-04_CSCO.md,✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado.
 swing,AMD,2026-11-06,CERRADA,-0.15466401909630534,-1.02,-0.11854300372864124,2026-11-24,tesis/swing/2026-11-06_AMD.md,✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado.
-swing,XOM,2026-11-06,ABIERTA,-0.01495546870231046,-0.25844407903301897,,,tesis/swing/2026-11-06_XOM.md,⚠ cerró debajo de la media de 50.
+swing,XOM,2026-11-06,ABIERTA,-0.00927845774778524,-0.16034017490222066,,,tesis/swing/2026-11-06_XOM.md,⚠ cerró debajo de la media de 50.
 swing,CRM,2026-11-09,NO EJECUTADA,,,,,tesis/swing/2026-11-09_CRM.md,máximo por sector (Tecnología)
 swing,QCOM,2026-11-09,NO EJECUTADA,,,,,tesis/swing/2026-11-09_QCOM.md,máximo por sector (Tecnología)
-swing,CVX,2026-11-10,ABIERTA,4.710734294777197e-05,0.000934165710710478,,,tesis/swing/2026-11-10_CVX.md,⚠ cerró debajo de la media de 50.
+swing,CVX,2026-11-10,ABIERTA,-4.711021762549006e-05,-0.0009342227172211163,,,tesis/swing/2026-11-10_CVX.md,⚠ cerró debajo de la media de 50.
 swing,CRM,2026-11-11,NO EJECUTADA,,,,,tesis/swing/2026-11-11_CRM.md,máximo por sector (Tecnología)
 swing,CSCO,2026-11-12,NO EJECUTADA,,,,,tesis/swing/2026-11-12_CSCO.md,máximo por sector (Tecnología)
 swing,GLOB,2026-11-20,NO EJECUTADA,,,,,tesis/swing/2026-11-20_GLOB.md,cartera llena (5 posiciones)
-swing,MRK,2026-11-20,ABIERTA,0.060313451682388886,0.9004843358000253,,,tesis/swing/2026-11-20_MRK.md,⚠ cerró debajo de la media de 50.
-swing,MSFT,2026-11-23,ABIERTA,-0.046967161056122864,-0.6775078731894787,,,tesis/swing/2026-11-23_MSFT.md,⚠ cerró debajo de la media de 50; está cerca del stop.
+swing,MRK,2026-11-20,ABIERTA,0.07375768817198058,1.1012077901534685,,,tesis/swing/2026-11-20_MRK.md,"en curso, sin alertas."
+swing,MSFT,2026-11-23,CERRADA,-0.06932344480035912,-1.04,-0.0958353098499819,2026-12-04,tesis/swing/2026-11-23_MSFT.md,✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado.
 swing,PYPL,2026-11-23,NO EJECUTADA,,,,,tesis/swing/2026-11-23_PYPL.md,cartera llena (5 posiciones)
 swing,GLOB,2026-11-23,NO EJECUTADA,,,,,tesis/swing/2026-11-23_GLOB.md,cartera llena (5 posiciones)
 swing,PYPL,2026-11-24,NO EJECUTADA,,,,,tesis/swing/2026-11-24_PYPL.md,cartera llena (5 posiciones)
 swing,PFE,2026-11-24,NO EJECUTADA,,,,,tesis/swing/2026-11-24_PFE.md,cartera llena (5 posiciones)
-momentum,PANW,2026-11-24,ABIERTA,0.36256638248409856,,0.311400313308666,,tesis/momentum/2026-11-24_PANW.md,✔ firme: sigue entre las primeras.
-momentum,DOCU,2026-11-24,ABIERTA,-0.036846384775555574,,-0.08801245395098811,,tesis/momentum/2026-11-24_DOCU.md,"◐ en zona de margen (puesto #10): se queda, pero perdió fuerza."
-momentum,COP,2026-11-24,ABIERTA,0.026577039991309892,,-0.024589029184122646,,tesis/momentum/2026-11-24_COP.md,"⚠ cayó al puesto #18: si sigue así, sale en la próxima revisión."
+momentum,PANW,2026-11-24,ABIERTA,0.3764306352553466,,0.3410495140225336,,tesis/momentum/2026-11-24_PANW.md,✔ firme: sigue entre las primeras.
+momentum,DOCU,2026-11-24,ABIERTA,0.10827943982545829,,0.07289831859264528,,tesis/momentum/2026-11-24_DOCU.md,"⚠ cayó al puesto #12: si sigue así, sale en la próxima revisión."
+momentum,COP,2026-11-24,ABIERTA,0.025233309675660287,,-0.01014781155715272,,tesis/momentum/2026-11-24_COP.md,"⚠ cayó al puesto #25: si sigue así, sale en la próxima revisión."
 swing,CRM,2026-11-25,NO EJECUTADA,,,,,tesis/swing/2026-11-25_CRM.md,cartera llena (5 posiciones)
