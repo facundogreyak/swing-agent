@@ -2,384 +2,388 @@
 Parámetros registrados -> versión 13e0e78b (v4.1-retroceso-4R)
 
 Descargando precios...
-  SPY        OK         7 velas
+  SPY        OK         3 velas
   SPY.BA     OK         1180 velas
-  AAPL       OK         7 velas
-  AAPL.BA    OK         6 velas
-  MSFT       OK         7 velas
-  MSFT.BA    OK         6 velas
-  GOOGL      OK         7 velas
-  GOOGL.BA   OK         6 velas
-  AMZN       OK         7 velas
+  AAPL       OK         3 velas
+  AAPL.BA    OK         4 velas
+  MSFT       OK         3 velas
+  MSFT.BA    OK         4 velas
+  GOOGL      OK         3 velas
+  GOOGL.BA   OK         4 velas
+  AMZN       OK         3 velas
   AMZN.BA    OK         1647 velas
-  NVDA       OK         7 velas
+  NVDA       OK         3 velas
   NVDA.BA    OK         1647 velas
-  META       OK         7 velas
+  META       OK         3 velas
   META.BA    OK         1 velas
-  TSLA       OK         7 velas
+  TSLA       OK         3 velas
   TSLA.BA    OK         1647 velas
-  AVGO       OK         7 velas
+  AVGO       OK         3 velas
   AVGO.BA    OK         1 velas
-  ORCL       OK         7 velas
-  ORCL.BA    OK         6 velas
-  ADBE       OK         7 velas
+  ORCL       OK         3 velas
+  ORCL.BA    OK         4 velas
+  ADBE       OK         3 velas
   ADBE.BA    OK         1647 velas
-  CRM        OK         7 velas
+  CRM        OK         3 velas
   CRM.BA     OK         1646 velas
-  AMD        OK         7 velas
+  AMD        OK         3 velas
   AMD.BA     OK         1493 velas
-  INTC       OK         7 velas
-  INTC.BA    OK         6 velas
-  QCOM       OK         7 velas
-  QCOM.BA    OK         6 velas
-  CSCO       OK         7 velas
-  CSCO.BA    OK         6 velas
-  IBM        OK         7 velas
-  IBM.BA     OK         6 velas
-  TSM        OK         7 velas
-  TSM.BA     OK         6 velas
-  NFLX       OK         7 velas
+  INTC       OK         3 velas
+  INTC.BA    OK         4 velas
+  QCOM       OK         3 velas
+  QCOM.BA    OK         4 velas
+  CSCO       OK         3 velas
+  CSCO.BA    OK         4 velas
+  IBM        OK         3 velas
+  IBM.BA     OK         4 velas
+  TSM        OK         3 velas
+  TSM.BA     OK         4 velas
+  NFLX       OK         3 velas
   NFLX.BA    OK         1647 velas
-  UBER       OK         1911 velas
+  UBER       OK         1910 velas
   UBER.BA    OK         1070 velas
-  PYPL       OK         7 velas
+  PYPL       OK         3 velas
   PYPL.BA    OK         1874 velas
-  MELI       OK         7 velas
-  MELI.BA    OK         6 velas
-  GLOB       OK         7 velas
+  MELI       OK         3 velas
+  MELI.BA    OK         4 velas
+  GLOB       OK         3 velas
   GLOB.BA    OK         1102 velas
-  NU         OK         1259 velas
+  NU         OK         1258 velas
   NU.BA      OK         668 velas
-  VIST       OK         1858 velas
+  VIST       OK         1857 velas
   VIST.BA    OK         1 velas
-  PBR        OK         7 velas
+  PBR        OK         3 velas
   PBR.BA     OK         1 velas
-  VALE       OK         7 velas
-  VALE.BA    OK         6 velas
-  JPM        OK         7 velas
-  JPM.BA     OK         6 velas
-  BAC        OK         7 velas
+  VALE       OK         3 velas
+  VALE.BA    OK         4 velas
+  JPM        OK         3 velas
+  JPM.BA     OK         4 velas
+  BAC        OK         3 velas
   BAC.BA     OK         1 velas
-  C          OK         7 velas
-  C.BA       OK         6 velas
-  V          OK         7 velas
+  C          OK         3 velas
+  C.BA       OK         4 velas
+  V          OK         3 velas
   V.BA       OK         1572 velas
-  BRK-B      OK         7 velas
+  BRK-B      OK         3 velas
   BRKB.BA    OK         1410 velas
-  COIN       OK         1426 velas
+  COIN       OK         1425 velas
   COIN.BA    OK         1 velas
-  MSTR       OK         7 velas
+  MSTR       OK         3 velas
   MSTR.BA    OK         1071 velas
-  KO         OK         7 velas
-  KO.BA      OK         6 velas
-  PEP        OK         7 velas
-  PEP.BA     OK         6 velas
-  PG         OK         7 velas
-  PG.BA      OK         6 velas
-  MCD        OK         7 velas
-  MCD.BA     OK         6 velas
-  WMT        OK         7 velas
-  WMT.BA     OK         6 velas
-  HD         OK         7 velas
-  HD.BA      OK         6 velas
-  NKE        OK         7 velas
-  NKE.BA     OK         6 velas
-  DIS        OK         7 velas
-  DISN.BA    OK         6 velas
-  JNJ        OK         7 velas
-  JNJ.BA     OK         6 velas
-  PFE        OK         7 velas
-  PFE.BA     OK         6 velas
-  MRK        OK         7 velas
-  MRK.BA     OK         6 velas
-  LLY        OK         7 velas
-  LLY.BA     OK         6 velas
-  XOM        OK         7 velas
-  XOM.BA     OK         6 velas
-  CVX        OK         7 velas
-  CVX.BA     OK         6 velas
-  CAT        OK         7 velas
-  CAT.BA     OK         6 velas
-  BA         OK         7 velas
-  BA.BA      OK         6 velas
-  BABA       OK         7 velas
+  KO         OK         3 velas
+  KO.BA      OK         4 velas
+  PEP        OK         3 velas
+  PEP.BA     OK         4 velas
+  PG         OK         3 velas
+  PG.BA      OK         4 velas
+  MCD        OK         3 velas
+  MCD.BA     OK         4 velas
+  WMT        OK         3 velas
+  WMT.BA     OK         4 velas
+  HD         OK         3 velas
+  HD.BA      OK         4 velas
+  NKE        OK         3 velas
+  NKE.BA     OK         4 velas
+  DIS        OK         3 velas
+  DISN.BA    OK         4 velas
+  JNJ        OK         3 velas
+  JNJ.BA     OK         4 velas
+  PFE        OK         3 velas
+  PFE.BA     OK         4 velas
+  MRK        OK         3 velas
+  MRK.BA     OK         4 velas
+  LLY        OK         3 velas
+  LLY.BA     OK         4 velas
+  XOM        OK         3 velas
+  XOM.BA     OK         4 velas
+  CVX        OK         3 velas
+  CVX.BA     OK         4 velas
+  CAT        OK         3 velas
+  CAT.BA     OK         4 velas
+  BA         OK         3 velas
+  BA.BA      OK         4 velas
+  BABA       OK         3 velas
   BABA.BA    OK         1647 velas
-  AAL        OK         7 velas
+  AAL        OK         3 velas
   AAL.BA     OK         1 velas
-  ABBV       OK         7 velas
+  ABBV       OK         3 velas
   ABBV.BA    OK         1097 velas
-  ABNB       OK         1510 velas
+  ABNB       OK         1509 velas
   ABNB.BA    OK         1071 velas
-  ABT        OK         7 velas
-  ABT.BA     OK         6 velas
-  ACN        OK         7 velas
+  ABT        OK         3 velas
+  ABT.BA     OK         4 velas
+  ACN        OK         3 velas
   ACN.BA     OK         656 velas
-  ADI        OK         7 velas
-  ADI.BA     OK         6 velas
-  ADP        OK         7 velas
-  ADP.BA     OK         6 velas
-  AEM        OK         7 velas
+  ADI        OK         3 velas
+  ADI.BA     OK         4 velas
+  ADP        OK         3 velas
+  ADP.BA     OK         4 velas
+  AEM        OK         3 velas
   AEM.BA     OK         1481 velas
-  AIG        OK         7 velas
-  AIG.BA     OK         6 velas
-  AMAT       OK         7 velas
-  AMAT.BA    OK         6 velas
-  AMGN       OK         7 velas
-  AMGN.BA    OK         6 velas
-  AMX        OK         7 velas
+  AIG        OK         3 velas
+  AIG.BA     OK         4 velas
+  AMAT       OK         3 velas
+  AMAT.BA    OK         4 velas
+  AMGN       OK         3 velas
+  AMGN.BA    OK         4 velas
+  AMX        OK         3 velas
   AMX.BA     OK         5 velas
-  ANET       OK         7 velas
+  ANET       OK         3 velas
   ANET.BA    OK         144 velas
-  ARCO       OK         7 velas
+  ARCO       OK         3 velas
   ARCO.BA    OK         1647 velas
-  ARM        OK         817 velas
+  ARM        OK         816 velas
   ARM.BA     OK         1 velas
-  ASML       OK         7 velas
+  ASML       OK         3 velas
   ASML.BA    OK         386 velas
-  AXP        OK         7 velas
-  AXP.BA     OK         6 velas
-  AZN        OK         7 velas
-  AZN.BA     OK         6 velas
-  B          OK         7 velas
+  AXP        OK         3 velas
+  AXP.BA     OK         4 velas
+  AZN        OK         3 velas
+  AZN.BA     OK         4 velas
+  B          OK         3 velas
   B.BA       OK         391 velas
-  BBD        OK         7 velas
-  BBD.BA     OK         6 velas
-  BHP        OK         7 velas
-  BHP.BA     OK         6 velas
-  BIDU       OK         7 velas
+  BBD        OK         3 velas
+  BBD.BA     OK         4 velas
+  BHP        OK         3 velas
+  BHP.BA     OK         4 velas
+  BIDU       OK         3 velas
   BIDU.BA    OK         1646 velas
-  BKNG       OK         7 velas
+  BKNG       OK         3 velas
   BKNG.BA    OK         614 velas
-  BKR        OK         7 velas
+  BKR        OK         3 velas
   BKR.BA     OK         1 velas
-  BMY        OK         7 velas
-  BMY.BA     OK         6 velas
-  BP         OK         7 velas
-  BP.BA      OK         6 velas
-  BX         OK         7 velas
+  BMY        OK         3 velas
+  BMY.BA     OK         4 velas
+  BP         OK         3 velas
+  BP.BA      OK         4 velas
+  BX         OK         3 velas
   BX.BA      OK         220 velas
-  CAAP       OK         2230 velas
+  CAAP       OK         2229 velas
   CAAP.BA    OK         1 velas
-  CAH        OK         7 velas
-  CAH.BA     OK         6 velas
-  CCL        OK         7 velas
+  CAH        OK         3 velas
+  CAH.BA     OK         4 velas
+  CCL        OK         3 velas
   CCL.BA     OK         630 velas
-  CEG        OK         1232 velas
+  CEG        OK         1231 velas
   CEG.BA     OK         388 velas
-  CL         OK         7 velas
-  CL.BA      OK         6 velas
-  COP        OK         7 velas
+  CL         OK         3 velas
+  CL.BA      OK         4 velas
+  COP        OK         3 velas
   COP.BA     OK         143 velas
-  COST       OK         7 velas
-  COST.BA    OK         6 velas
-  CRWD       OK         1889 velas
+  COST       OK         3 velas
+  COST.BA    OK         4 velas
+  CRWD       OK         1888 velas
   CRWD.BA    OK         144 velas
-  CVS        OK         7 velas
+  CVS        OK         3 velas
   CVS.BA     OK         657 velas
-  DAL        OK         7 velas
+  DAL        OK         3 velas
   DAL.BA     OK         654 velas
-  DE         OK         7 velas
-  DE.BA      OK         6 velas
-  DELL       OK         7 velas
+  DE         OK         3 velas
+  DE.BA      OK         4 velas
+  DELL       OK         3 velas
   DELL.BA    OK         70 velas
-  DHR        OK         7 velas
+  DHR        OK         3 velas
   DHR.BA     OK         1 velas
-  DOCU       OK         2171 velas
+  DOCU       OK         2170 velas
   DOCU.BA    OK         1 velas
   EA         OK         1 velas
   EA.BA      OK         1 velas
-  EBAY       OK         7 velas
-  EBAY.BA    OK         6 velas
-  ETSY       OK         7 velas
+  EBAY       OK         3 velas
+  EBAY.BA    OK         4 velas
+  ETSY       OK         3 velas
   ETSY.BA    OK         1 velas
-  F          OK         7 velas
+  F          OK         3 velas
   F.BA       OK         1071 velas
-  FCX        OK         7 velas
-  FCX.BA     OK         6 velas
-  FDX        OK         7 velas
-  FDX.BA     OK         6 velas
-  FSLR       OK         7 velas
-  FSLR.BA    OK         6 velas
-  GE         OK         7 velas
-  GE.BA      OK         6 velas
-  GEV        OK         683 velas
+  FCX        OK         3 velas
+  FCX.BA     OK         4 velas
+  FDX        OK         3 velas
+  FDX.BA     OK         4 velas
+  FSLR       OK         3 velas
+  FSLR.BA    OK         4 velas
+  GE         OK         3 velas
+  GE.BA      OK         4 velas
+  GEV        OK         682 velas
   GEV.BA     OK         70 velas
-  GGB        OK         7 velas
-  GGB.BA     OK         1645 velas
-  GILD       OK         7 velas
+  GGB        OK         3 velas
+  GGB.BA     OK         1646 velas
+  GILD       OK         3 velas
   GILD.BA    OK         1647 velas
-  GLW        OK         7 velas
-  GLW.BA     OK         6 velas
-  GM         OK         7 velas
+  GLW        OK         3 velas
+  GLW.BA     OK         4 velas
+  GM         OK         3 velas
   GM.BA      OK         1 velas
-  GS         OK         7 velas
+  GS         OK         3 velas
   GS.BA      OK         1876 velas
-  HAL        OK         7 velas
+  HAL        OK         3 velas
   HAL.BA     OK         1 velas
-  HMC        OK         7 velas
+  HMC        OK         3 velas
   HMC.BA     OK         5 velas
-  HON        OK         7 velas
-  HON.BA     OK         6 velas
-  HOOD       OK         1352 velas
+  HON        OK         3 velas
+  HON.BA     OK         4 velas
+  HOOD       OK         1351 velas
   HOOD.BA    OK         266 velas
-  HPQ        OK         7 velas
-  HPQ.BA     OK         6 velas
-  HSBC       OK         7 velas
-  HSBC.BA    OK         6 velas
-  IBKR       OK         7 velas
+  HPQ        OK         3 velas
+  HPQ.BA     OK         4 velas
+  HSBC       OK         3 velas
+  HSBC.BA    OK         4 velas
+  IBKR       OK         3 velas
   IBKR.BA    OK         69 velas
-  INFY       OK         7 velas
+  INFY       OK         3 velas
   INFY.BA    OK         5 velas
-  ISRG       OK         7 velas
+  ISRG       OK         3 velas
   ISRG.BA    OK         1 velas
-  ITUB       OK         7 velas
+  ITUB       OK         3 velas
   ITUB.BA    OK         1815 velas
-  JD         OK         7 velas
+  JD         OK         3 velas
   JD.BA      OK         1646 velas
-  KLAC       OK         7 velas
+  KLAC       OK         3 velas
   KLAC.BA    OK         70 velas
-  KMB        OK         7 velas
-  KMB.BA     OK         6 velas
-  LIN        OK         7 velas
+  KMB        OK         3 velas
+  KMB.BA     OK         4 velas
+  LIN        OK         3 velas
   LIN.BA     OK         68 velas
-  LMT        OK         7 velas
-  LMT.BA     OK         6 velas
-  LRCX       OK         7 velas
+  LMT        OK         3 velas
+  LMT.BA     OK         4 velas
+  LRCX       OK         3 velas
   LRCX.BA    OK         1 velas
-  LVS        OK         7 velas
-  LVS.BA     OK         6 velas
-  MA         OK         7 velas
+  LVS        OK         3 velas
+  LVS.BA     OK         4 velas
+  MA         OK         3 velas
   MA.BA      OK         1 velas
-  MDLZ       OK         7 velas$BA.C.BA: possibly delisted; no timezone found
+  MDLZ       OK         3 velas$SCHW.BA: possibly delisted; no timezone found
+
+1 Failed download:
+['SCHW.BA']: possibly delisted; no timezone found
+$BA.C.BA: possibly delisted; no timezone found
 
 1 Failed download:
 ['BA.C.BA']: possibly delisted; no timezone found
 
   MDLZ.BA    OK         656 velas
-  MDT        OK         7 velas
-  MDT.BA     OK         6 velas
-  MMM        OK         7 velas
-  MMM.BA     OK         6 velas
-  MO         OK         7 velas
-  MO.BA      OK         6 velas
-  MRNA       OK         2016 velas
+  MDT        OK         3 velas
+  MDT.BA     OK         4 velas
+  MMM        OK         3 velas
+  MMM.BA     OK         4 velas
+  MO         OK         3 velas
+  MO.BA      OK         4 velas
+  MRNA       OK         2015 velas
   MRNA.BA    OK         638 velas
-  MRVL       OK         7 velas
+  MRVL       OK         3 velas
   MRVL.BA    OK         669 velas
-  MS         OK         7 velas
+  MS         OK         3 velas
   MS.BA      OK         70 velas
-  MU         OK         7 velas
+  MU         OK         3 velas
   MU.BA      OK         1067 velas
-  NEE        OK         7 velas
+  NEE        OK         3 velas
   NEE.BA     OK         143 velas
-  NEM        OK         7 velas
-  NEM.BA     OK         6 velas
-  NIO        OK         2076 velas
+  NEM        OK         3 velas
+  NEM.BA     OK         4 velas
+  NIO        OK         2075 velas
   NIO.BA     OK         1 velas
-  NOW        OK         7 velas
+  NOW        OK         3 velas
   NOW.BA     OK         383 velas
-  NTES       OK         7 velas
+  NTES       OK         3 velas
   NTES.BA    OK         1 velas
-  NUE        OK         7 velas
-  NUE.BA     OK         6 velas
-  NVO        OK         7 velas
+  NUE        OK         3 velas
+  NUE.BA     OK         4 velas
+  NVO        OK         3 velas
   NVO.BA     OK         140 velas
-  NVS        OK         7 velas
+  NVS        OK         3 velas
   NVS.BA     OK         5 velas
-  OXY        OK         7 velas
+  OXY        OK         3 velas
   OXY.BA     OK         1071 velas
-  PANW       OK         7 velas
+  PANW       OK         3 velas
   PANW.BA    OK         1066 velas
-  PAAS       OK         7 velas
+  PAAS       OK         3 velas
   PAAS.BA    OK         1411 velas
-  PAGS       OK         2236 velas
+  PAGS       OK         2235 velas
   PAGS.BA    OK         1 velas
-  PDD        OK         2109 velas
+  PDD        OK         2108 velas
   PDD.BA     OK         387 velas
-  PINS       OK         1926 velas
-  PINS.BA    OK         564 velas
-  PLTR       OK         1560 velas
+  PINS       OK         1925 velas
+  PINS.BA    OK         565 velas
+  PLTR       OK         1559 velas
   PLTR.BA    OK         665 velas
-  PM         OK         7 velas
+  PM         OK         3 velas
   PM.BA      OK         630 velas
-  RACE       OK         7 velas
+  RACE       OK         3 velas
   RACE.BA    OK         656 velas
-  RBLX       OK         1450 velas
+  RBLX       OK         1449 velas
   RBLX.BA    OK         1071 velas
-  RIO        OK         7 velas
-  RIO.BA     OK         6 velas
+  RIO        OK         3 velas
+  RIO.BA     OK         4 velas
   ROKU       OK         1 velas
   ROKU.BA    OK         1 velas
-  RTX        OK         7 velas
-  RTX.BA     OK         6 velas
-  SAP        OK         7 velas
-  SAP.BA     OK         6 velas
-  SBUX       OK         7 velas
-  SBUX.BA    OK         6 velas
-  SCCO       OK         7 velas
-  SCCO.BA    OK         6 velas
-  SCHW       OK         7 velas
-  SCHW.BA    OK         1 velas
-  SE         OK         2300 velas
+  RTX        OK         3 velas
+  RTX.BA     OK         4 velas
+  SAP        OK         3 velas
+  SAP.BA     OK         4 velas
+  SBUX       OK         3 velas
+  SBUX.BA    OK         4 velas
+  SCCO       OK         3 velas
+  SCCO.BA    OK         4 velas
+  SCHW       OK         3 velas
+  SCHW.BA    SIN DATOS  0 velas
+  SE         OK         2299 velas
   SE.BA      OK         1 velas
-  SHEL       OK         7 velas
-  SHEL.BA    OK         6 velas
-  SHOP       OK         7 velas
+  SHEL       OK         4 velas
+  SHEL.BA    OK         4 velas
+  SHOP       OK         3 velas
   SHOP.BA    OK         1 velas
-  SLB        OK         7 velas
-  SLB.BA     OK         6 velas
-  SNAP       OK         2462 velas
-  SNAP.BA    OK         1671 velas
-  SNOW       OK         1570 velas
+  SLB        OK         3 velas
+  SLB.BA     OK         4 velas
+  SNAP       OK         2461 velas
+  SNAP.BA    OK         1672 velas
+  SNOW       OK         1569 velas
   SNOW.BA    OK         1 velas
-  SONY       OK         7 velas
-  SONY.BA    OK         6 velas
-  SPGI       OK         7 velas
+  SONY       OK         3 velas
+  SONY.BA    OK         4 velas
+  SPGI       OK         3 velas
   SPGI.BA    OK         911 velas
-  SPOT       OK         2189 velas
+  SPOT       OK         2188 velas
   SPOT.BA    OK         1408 velas
-  STNE       OK         2045 velas
+  STNE       OK         2044 velas
   STNE.BA    OK         664 velas
-  T          OK         7 velas
-  T.BA       OK         6 velas
-  TGT        OK         7 velas
+  T          OK         3 velas
+  T.BA       OK         4 velas
+  TGT        OK         3 velas
   TGT.BA     OK         1622 velas
-  TM         OK         7 velas
-  TM.BA      OK         6 velas
-  TMO        OK         7 velas
+  TM         OK         3 velas
+  TM.BA      OK         4 velas
+  TMO        OK         3 velas
   TMO.BA     OK         1601 velas
-  TMUS       OK         7 velas
+  TMUS       OK         3 velas
   TMUS.BA    OK         539 velas
-  TTE        OK         7 velas
-  TTE.BA     OK         6 velas
-  TXN        OK         7 velas
-  TXN.BA     OK         6 velas
-  UAL        OK         7 velas
+  TTE        OK         3 velas
+  TTE.BA     OK         4 velas
+  TXN        OK         3 velas
+  TXN.BA     OK         4 velas
+  UAL        OK         3 velas
   UAL.BA     OK         1056 velas
-  UNH        OK         7 velas
+  UNH        OK         3 velas
   UNH.BA     OK         1 velas
-  UNP        OK         7 velas
+  UNP        OK         3 velas
   UNP.BA     OK         1 velas
-  UPST       OK         1506 velas
+  UPST       OK         1505 velas
   UPST.BA    OK         1071 velas
-  USB        OK         7 velas
-  USB.BA     OK         6 velas
-  VZ         OK         7 velas
-  VZ.BA      OK         6 velas
-  WFC        OK         7 velas
-  WFC.BA     OK         6 velas
-  XP         OK         1762 velas
+  USB        OK         3 velas
+  USB.BA     OK         4 velas
+  VZ         OK         3 velas
+  VZ.BA      OK         4 velas
+  WFC        OK         3 velas
+  WFC.BA     OK         4 velas
+  XP         OK         1761 velas
   XP.BA      OK         1 velas
-  XPEV       OK         1583 velas
+  XPEV       OK         1582 velas
   XPEV.BA    OK         387 velas
-  ZM         OK         1926 velas
+  ZM         OK         1925 velas
   ZM.BA      OK         1 velas
-  TEN        OK         7 velas
+  TEN        OK         3 velas
   TEN.BA     OK         1 velas
-  TXR        OK         7 velas
-  TXR.BA     OK         6 velas
+  TXR        OK         3 velas
+  TXR.BA     OK         4 velas
   BA.C.BA    SIN DATOS  0 velas
-  BA-C.BA    OK         6 velas
+  BA-C.BA    OK         4 velas
 
 Resumen de la base:
   AAL         2570 velas  2016-09-26 -> 2026-12-15
@@ -411,7 +415,7 @@ Resumen de la base:
   AMGN        2570 velas  2016-09-26 -> 2026-12-15
   AMGN.BA     2497 velas  2016-09-27 -> 2026-12-15
   AMX         2570 velas  2016-09-26 -> 2026-12-15
-  AMX.BA      2495 velas  2016-09-27 -> 2026-12-14
+  AMX.BA      2496 velas  2016-09-27 -> 2026-12-15
   AMZN        2570 velas  2016-09-26 -> 2026-12-15
   AMZN.BA     1652 velas  2020-03-12 -> 2026-12-15
   ANET        2570 velas  2016-09-26 -> 2026-12-15
@@ -436,7 +440,7 @@ Resumen de la base:
   BABA        2570 velas  2016-09-26 -> 2026-12-15
   BABA.BA     1652 velas  2020-03-12 -> 2026-12-15
   BAC         2570 velas  2016-09-26 -> 2026-12-15
-  BAC.BA        14 velas  2026-09-22 -> 2026-12-14  <-- revisar
+  BAC.BA        15 velas  2026-09-22 -> 2026-12-15  <-- revisar
   BBD         2570 velas  2016-09-26 -> 2026-12-15
   BBD.BA      2497 velas  2016-09-27 -> 2026-12-15
   BHP         2570 velas  2016-09-26 -> 2026-12-15
@@ -458,7 +462,7 @@ Resumen de la base:
   C           2570 velas  2016-09-26 -> 2026-12-15
   C.BA        2498 velas  2016-09-26 -> 2026-12-15
   CAAP        2230 velas  2018-02-01 -> 2026-12-15
-  CAAP.BA       50 velas  2026-09-24 -> 2026-12-14  <-- revisar
+  CAAP.BA       51 velas  2026-09-24 -> 2026-12-15  <-- revisar
   CAH         2570 velas  2016-09-26 -> 2026-12-15
   CAH.BA      2497 velas  2016-09-27 -> 2026-12-15
   CAT         2570 velas  2016-09-26 -> 2026-12-15
@@ -516,7 +520,7 @@ Resumen de la base:
   GEV          683 velas  2024-03-27 -> 2026-12-15
   GEV.BA        70 velas  2026-09-02 -> 2026-12-15  <-- revisar
   GGB         2570 velas  2016-09-26 -> 2026-12-15
-  GGB.BA      1650 velas  2020-03-13 -> 2026-12-14
+  GGB.BA      1651 velas  2020-03-13 -> 2026-12-15
   GILD        2570 velas  2016-09-26 -> 2026-12-15
   GILD.BA     1652 velas  2020-03-12 -> 2026-12-15
   GLOB        2570 velas  2016-09-26 -> 2026-12-15
@@ -534,7 +538,7 @@ Resumen de la base:
   HD          2570 velas  2016-09-26 -> 2026-12-15
   HD.BA       2498 velas  2016-09-26 -> 2026-12-15
   HMC         2570 velas  2016-09-26 -> 2026-12-15
-  HMC.BA      2495 velas  2016-09-27 -> 2026-12-14
+  HMC.BA      2496 velas  2016-09-27 -> 2026-12-15
   HON         2570 velas  2016-09-26 -> 2026-12-15
   HON.BA      2497 velas  2016-09-27 -> 2026-12-15
   HOOD        1352 velas  2021-07-29 -> 2026-12-15
@@ -548,7 +552,7 @@ Resumen de la base:
   IBM         2570 velas  2016-09-26 -> 2026-12-15
   IBM.BA      2498 velas  2016-09-26 -> 2026-12-15
   INFY        2570 velas  2016-09-26 -> 2026-12-15
-  INFY.BA     2496 velas  2016-09-27 -> 2026-12-14
+  INFY.BA     2497 velas  2016-09-27 -> 2026-12-15
   INTC        2570 velas  2016-09-26 -> 2026-12-15
   INTC.BA     2498 velas  2016-09-26 -> 2026-12-15
   ISRG        2570 velas  2016-09-26 -> 2026-12-15
@@ -630,7 +634,7 @@ Resumen de la base:
   NVO         2570 velas  2016-09-26 -> 2026-12-15
   NVO.BA       140 velas  2026-05-21 -> 2026-12-15  <-- revisar
   NVS         2570 velas  2016-09-26 -> 2026-12-15
-  NVS.BA      2495 velas  2016-09-27 -> 2026-12-14
+  NVS.BA      2496 velas  2016-09-27 -> 2026-12-15
   ORCL        2570 velas  2016-09-26 -> 2026-12-15
   ORCL.BA     2498 velas  2016-09-26 -> 2026-12-15
   OXY         2570 velas  2016-09-26 -> 2026-12-15
@@ -652,7 +656,7 @@ Resumen de la base:
   PG          2570 velas  2016-09-26 -> 2026-12-15
   PG.BA       2498 velas  2016-09-26 -> 2026-12-15
   PINS        1926 velas  2019-04-18 -> 2026-12-15
-  PINS.BA      564 velas  2024-05-13 -> 2026-12-14
+  PINS.BA      565 velas  2024-05-13 -> 2026-12-15
   PLTR        1560 velas  2020-09-30 -> 2026-12-15
   PLTR.BA      665 velas  2024-03-19 -> 2026-12-15
   PM          2570 velas  2016-09-26 -> 2026-12-15
@@ -688,7 +692,7 @@ Resumen de la base:
   SLB         2570 velas  2016-09-26 -> 2026-12-15
   SLB.BA      2497 velas  2016-09-27 -> 2026-12-15
   SNAP        2462 velas  2017-03-02 -> 2026-12-15
-  SNAP.BA     1676 velas  2020-02-04 -> 2026-12-14
+  SNAP.BA     1677 velas  2020-02-04 -> 2026-12-15
   SNOW        1570 velas  2020-09-16 -> 2026-12-15
   SNOW.BA       52 velas  2026-09-24 -> 2026-12-15  <-- revisar
   SONY        2570 velas  2016-09-26 -> 2026-12-15
@@ -757,11 +761,11 @@ Resumen de la base:
   ZM.BA         52 velas  2026-09-24 -> 2026-12-15  <-- revisar
 
 === 2a. Paper trading swing ===
-  2026-12-14: {'MANTENER': 3, 'NO_OPERAR': 46, 'VENDER': 1} · cartera USD 9,693.61
+  2026-12-15: {'MANTENER': 3, 'NO_OPERAR': 47} · cartera USD 9,606.58
 Paper trading actualizado.
 
 === 2b. Paper trading momentum ===
-  2026-12-14: seguimiento · cartera USD 8,590.77 · posiciones 5
+  2026-12-15: seguimiento · cartera USD 8,563.53 · posiciones 5
 Momentum: paper trading actualizado.
 
 === 3a. Backtest y calibración swing ===
@@ -932,25 +936,25 @@ Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 | Máximo de 52 semanas | después | 5235 | 0.55% | 0.39% | 53% | +0.10% | 48% |
 
 === 4. CEDEARs en pesos ===
-CCL implícito (mediana de 180 CEDEARs): 1,764.66
+CCL implícito (mediana de 179 CEDEARs): 1,743.36
 estado
-normal                                165
-caro                                   11
-barato                                  4
-ratio o precio a revisar                3
+normal                                156
+caro                                   14
+barato                                  9
+ratio o precio a revisar                4
 precio en pesos viejo (2026-08-03)      1
 precio en pesos viejo (2026-11-11)      1
 precio en pesos viejo (2025-07-28)      1
-A revisar: BA-C (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar)
+A revisar: BA-C (ratio o precio a revisar), DISN (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar)
 
 === 4b. Tesis de inversión y revisión semanal ===
 Tesis: 0 nuevas · 66 en total (8 abiertas, 21 cerradas)
 
 === 4c. Tesis y revisiones en la web + PDF semanal ===
-Publicar: 10 páginas actualizadas en docs/
+Publicar: 9 páginas actualizadas en docs/
 
 === 5. Tablero ===
 Tablero generado: docs/index.html
 
 === 6. Alertas por mail ===
-Alertas: no se pudo enviar el mail: Connection unexpectedly closed
+Alertas: sin novedades hoy.
