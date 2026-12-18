@@ -1,26 +1,26 @@
 # Momentum (m4-ampliado-top5-mensual-tope25) – booms del momento
 
-Período: 2017-10-06 → 2026-12-15 · 183 acciones · Parámetros: puntaje=mix, top_n=5, rebalanceo_dias=21, buffer=5, max_por_sector=3, filtro_mercado=False
+Período: 2017-10-06 → 2026-12-17 · 183 acciones · Parámetros: puntaje=mix, top_n=5, rebalanceo_dias=21, buffer=5, max_por_sector=3, filtro_mercado=False
 
 ## Resultado
 
 | Métrica | Valor |
 |---|---|
-| retorno_anual (CAGR) | 39.7% |
+| retorno_anual (CAGR) | 40.6% |
 | max_drawdown | -51.7% |
-| retorno/caida (MAR) | 0.77 |
-| retorno_total | 2060.5% |
-| compras_por_anio | 20.89 |
-| aciertos | 57.3% |
-| retorno_prom_por_posicion | 30.8% |
-| dias_prom_en_posicion | 62.85 |
-| rotacion_anual | 7.48 |
+| retorno/caida (MAR) | 0.78 |
+| retorno_total | 2193.2% |
+| compras_por_anio | 21.31 |
+| aciertos | 56.9% |
+| retorno_prom_por_posicion | 30.6% |
+| dias_prom_en_posicion | 62.32 |
+| rotacion_anual | 8.11 |
 | pct_en_acciones | 99.4% |
 | pct_en_spy | 0.6% |
-| spy_retorno_anual | 13.1% |
+| spy_retorno_anual | 13.7% |
 | spy_max_drawdown | -33.7% |
 
-**Referencia:** las mismas 183 acciones en partes iguales rindieron 18.3% anual (caída máx. -35.3%). La diferencia contra SPY es en gran parte por haber elegido la lista hoy; la ventaja real de la estrategia se mide contra esta referencia.
+**Referencia:** las mismas 183 acciones en partes iguales rindieron 18.7% anual (caída máx. -35.3%). La diferencia contra SPY es en gran parte por haber elegido la lista hoy; la ventaja real de la estrategia se mide contra esta referencia.
 
 ## Retorno por año
 
@@ -35,7 +35,7 @@ Período: 2017-10-06 → 2026-12-15 · 183 acciones · Parámetros: puntaje=mix,
 | 2023 | 20.9% | 37.0% | 26.2% |
 | 2024 | 71.3% | 20.5% | 24.9% |
 | 2025 | 66.6% | 27.5% | 17.7% |
-| 2026 | 73.5% | 9.1% | 1.8% |
+| 2026 | 84.2% | 12.7% | 6.3% |
 
 ## Qué acciones aportaron (posiciones cerradas)
 
@@ -58,63 +58,63 @@ Misma configuración. 'Ampliado' = 183 acciones con CEDEAR en BYMA y liquidez su
 
 | Universo | Acciones | Retorno anual | Caída máx. | Antes de 2023 | Desde 2023 | Partes iguales |
 |---|---|---|---|---|---|---|
-| base | 50 | 23.5% | -39.9% | 24.5% | 20.3% | 19.5% |
-| ampliado | 183 | 39.7% | -51.7% | 27.8% | 31.1% | 18.3% |
+| base | 50 | 24.0% | -39.9% | 24.5% | 20.5% | 20.0% |
+| ampliado | 183 | 40.6% | -51.7% | 27.8% | 32.7% | 18.7% |
 
 ## Qué pesa más en el resultado
 
 Retorno anual promedio de todas las combinaciones que usan cada valor. 'Dentro' = hasta 2023-01-01 · 'Fuera' = desde 2023-01-01. Un parámetro es confiable si el mejor valor coincide dentro y fuera.
 
-**puntaje** — impacto fuera de muestra: 12.2% (mejor dentro: r126, mejor fuera: r126)
+**puntaje** — impacto fuera de muestra: 14.3% (mejor dentro: r126, mejor fuera: r252)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
-| mix | 30.2% | 32.7% | -38.7% |
-| r126 | 53.1% | 44.9% | -39.8% |
-| r252 | 36.7% | 44.2% | -42.6% |
+| mix | 30.2% | 34.1% | -38.7% |
+| r126 | 53.1% | 45.8% | -39.8% |
+| r252 | 36.7% | 48.3% | -42.6% |
 
 **max_por_sector** — impacto fuera de muestra: 10.5% (mejor dentro: no, mejor fuera: 3)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
-| 3 | 38.7% | 45.9% | -36.5% |
-| no | 41.3% | 35.4% | -44.2% |
+| 3 | 38.7% | 48.0% | -36.5% |
+| no | 41.3% | 37.5% | -44.2% |
 
-**top_n** — impacto fuera de muestra: 7.9% (mejor dentro: 5, mejor fuera: 5)
+**top_n** — impacto fuera de muestra: 8.5% (mejor dentro: 5, mejor fuera: 5)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
-| 10 | 34.2% | 37.1% | -38.2% |
-| 5 | 46.2% | 44.9% | -42.7% |
-| 8 | 39.5% | 39.9% | -40.3% |
+| 10 | 34.2% | 38.9% | -38.2% |
+| 5 | 46.2% | 47.4% | -42.7% |
+| 8 | 39.5% | 41.9% | -40.3% |
 
 **rebalanceo_dias** — impacto fuera de muestra: 4.1% (mejor dentro: 21, mejor fuera: 5)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
-| 21 | 41.1% | 38.6% | -41.1% |
-| 5 | 38.9% | 42.7% | -39.7% |
+| 21 | 41.1% | 40.7% | -41.1% |
+| 5 | 38.9% | 44.8% | -39.7% |
 
-**buffer** — impacto fuera de muestra: 1.2% (mejor dentro: 10, mejor fuera: 5)
+**buffer** — impacto fuera de muestra: 1.3% (mejor dentro: 10, mejor fuera: 5)
 
 | Valor | CAGR dentro | CAGR fuera | Caída fuera |
 |---|---|---|---|
-| 10 | 41.1% | 40.0% | -40.1% |
-| 5 | 38.8% | 41.2% | -40.7% |
+| 10 | 41.1% | 42.1% | -40.1% |
+| 5 | 38.8% | 43.4% | -40.7% |
 
 ## Top 10 combinaciones (elegidas con datos dentro de muestra)
 
 | puntaje   |   top_n |   rebalanceo_dias |   buffer | max_por_sector   | in_retorno_anual (CAGR)   | in_max_drawdown   | out_retorno_anual (CAGR)   | out_max_drawdown   | out_spy_retorno_anual   |   out_compras_por_anio |
 |:----------|--------:|------------------:|---------:|:-----------------|:--------------------------|:------------------|:---------------------------|:-------------------|:------------------------|-----------------------:|
-| r126      |       5 |                21 |       10 | no               | 73.4%                     | -38.4%            | 52.0%                      | -46.5%             | 17.6%                   |                  19    |
-| r126      |       5 |                21 |       10 | 3                | 71.9%                     | -41.3%            | 62.4%                      | -37.2%             | 17.6%                   |                  20.77 |
-| r126      |       8 |                21 |       10 | no               | 65.2%                     | -37.5%            | 34.5%                      | -45.9%             | 17.6%                   |                  29.64 |
-| r126      |       5 |                 5 |       10 | no               | 67.0%                     | -40.0%            | 37.8%                      | -46.8%             | 17.6%                   |                  23.56 |
-| r126      |       8 |                21 |       10 | 3                | 60.2%                     | -38.3%            | 39.4%                      | -33.1%             | 17.6%                   |                  32.17 |
-| r126      |       5 |                21 |        5 | no               | 63.9%                     | -41.8%            | 51.7%                      | -46.4%             | 17.6%                   |                  21.53 |
-| r126      |       5 |                 5 |       10 | 3                | 61.6%                     | -40.4%            | 53.9%                      | -38.5%             | 17.6%                   |                  25.33 |
-| r126      |       5 |                 5 |        5 | no               | 59.1%                     | -40.7%            | 46.9%                      | -44.1%             | 17.6%                   |                  29.38 |
-| r126      |       5 |                21 |        5 | 3                | 66.2%                     | -45.9%            | 64.1%                      | -39.3%             | 17.6%                   |                  23.56 |
-| r126      |       5 |                 5 |        5 | 3                | 56.8%                     | -39.9%            | 60.0%                      | -38.3%             | 17.6%                   |                  33.18 |
+| r126      |       5 |                21 |       10 | no               | 73.4%                     | -38.4%            | 53.0%                      | -46.5%             | 18.9%                   |                  18.97 |
+| r126      |       5 |                21 |       10 | 3                | 71.9%                     | -41.3%            | 63.5%                      | -37.2%             | 18.9%                   |                  20.74 |
+| r126      |       8 |                21 |       10 | no               | 65.2%                     | -37.5%            | 35.1%                      | -45.9%             | 18.9%                   |                  29.59 |
+| r126      |       5 |                 5 |       10 | no               | 67.0%                     | -40.0%            | 38.9%                      | -46.8%             | 18.9%                   |                  23.52 |
+| r126      |       8 |                21 |       10 | 3                | 60.2%                     | -38.3%            | 40.1%                      | -33.1%             | 18.9%                   |                  32.12 |
+| r126      |       5 |                21 |        5 | no               | 63.9%                     | -41.8%            | 52.7%                      | -46.4%             | 18.9%                   |                  21.5  |
+| r126      |       5 |                 5 |       10 | 3                | 61.6%                     | -40.4%            | 55.7%                      | -38.5%             | 18.9%                   |                  25.29 |
+| r126      |       5 |                 5 |        5 | no               | 59.1%                     | -40.7%            | 47.9%                      | -44.1%             | 18.9%                   |                  29.34 |
+| r126      |       5 |                21 |        5 | 3                | 66.2%                     | -45.9%            | 65.3%                      | -39.3%             | 18.9%                   |                  23.52 |
+| r126      |       5 |                 5 |        5 | 3                | 56.8%                     | -39.9%            | 61.0%                      | -38.3%             | 18.9%                   |                  33.14 |
 
-Correlación de ranking dentro vs fuera: **0.33**
+Correlación de ranking dentro vs fuera: **0.30**
