@@ -1,24 +1,24 @@
 # Backtest – v4.1-retroceso-4R
 
-Período: 2017-07-13 → 2026-12-17 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
+Período: 2017-07-13 → 2026-12-18 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
 
 ## Configuración actual
 
 | Métrica | Valor |
 |---|---|
-| operaciones | 636 |
+| operaciones | 637 |
 | win_rate | 44.7% |
-| r_promedio (expectancy) | 0.16 |
+| r_promedio (expectancy) | 0.17 |
 | ganancia_prom_R | 1.57 |
 | perdida_prom_R | -0.97 |
-| profit_factor | 1.29 |
-| dias_prom_en_posicion | 14.18 |
-| retorno_total | 138.7% |
-| retorno_anual (CAGR) | 9.7% |
+| profit_factor | 1.30 |
+| dias_prom_en_posicion | 14.16 |
+| retorno_total | 141.2% |
+| retorno_anual (CAGR) | 9.8% |
 | max_drawdown | -23.1% |
 | retorno/caida (MAR) | 0.42 |
 | exposicion_prom | 69.6% |
-| spy_retorno_anual | 13.8% |
+| spy_retorno_anual | 14.0% |
 | spy_max_drawdown | -33.7% |
 
 ## Retorno por año
@@ -34,22 +34,22 @@ Período: 2017-07-13 → 2026-12-17 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 3.1% | 6.3% |
+| 2026 | 4.1% | 7.5% |
 
 ## Variantes de riesgo por operación
 
 | Variante | operaciones | win_rate | r_promedio (expectancy) | retorno_anual (CAGR) | max_drawdown | exposicion_prom |
 |---|---|---|---|---|---|---|
-| efectivo en SPY: sí | 636 | 44.7% | 0.16 | 7.5% | -40.8% | 69.6% |
-| riesgo 0.5% | 638 | 44.7% | 0.17 | 5.5% | -12.5% | 40.1% |
-| riesgo 1.0% | 636 | 44.7% | 0.16 | 9.7% | -23.1% | 69.6% |
-| riesgo 2.0% | 619 | 43.3% | 0.17 | 10.4% | -30.1% | 78.5% |
+| efectivo en SPY: sí | 637 | 44.7% | 0.17 | 7.6% | -40.8% | 69.6% |
+| riesgo 0.5% | 639 | 44.8% | 0.17 | 5.5% | -12.5% | 40.1% |
+| riesgo 1.0% | 637 | 44.7% | 0.17 | 9.8% | -23.1% | 69.6% |
+| riesgo 2.0% | 620 | 43.4% | 0.17 | 10.4% | -30.1% | 78.5% |
 
 ## Resultado por motivo de salida
 
 | Motivo | Operaciones | R promedio |
 |---|---|---|
-| FIN PERÍODO | 4 | 0.03 |
+| FIN PERÍODO | 5 | 0.25 |
 | OBJETIVO | 15 | 3.93 |
 | OBJETIVO (gap) | 7 | 4.68 |
 | STOP | 213 | -1.07 |
@@ -63,22 +63,22 @@ Período: 2017-07-13 → 2026-12-17 · Tickers con datos: 50 de 50 · Capital in
 | China | 12 | 42% | 0.38 | 955 |
 | Consumo | 131 | 38% | 0.04 | -1,007 |
 | Energía / Industria | 63 | 41% | 0.11 | 1,497 |
-| Financieras | 86 | 48% | 0.14 | 1,863 |
+| Financieras | 86 | 48% | 0.15 | 1,964 |
 | Latam / Brasil | 86 | 43% | 0.17 | 1,363 |
-| Salud | 71 | 54% | 0.28 | 2,680 |
-| Tecnología | 187 | 47% | 0.22 | 6,493 |
+| Salud | 71 | 54% | 0.28 | 2,653 |
+| Tecnología | 188 | 47% | 0.22 | 6,653 |
 
 ## Últimas 10 operaciones
 
 | ticker   | sector              | fecha_entrada   |   precio_entrada |   stop_inicial |   objetivo |   cantidad | fecha_salida   |   precio_salida | motivo_salida   |   dias |   pnl_usd |   r_multiple |
 |:---------|:--------------------|:----------------|-----------------:|---------------:|-----------:|-----------:|:---------------|----------------:|:----------------|-------:|----------:|-------------:|
-| JNJ      | Salud               | 2026-10-15      |          257.11  |       244.952  |   305.74   |    20.6798 | 2026-11-12     |         283.52  | TIEMPO          |     20 |    529.38 |         2.11 |
 | AMD      | Tecnología          | 2026-11-05      |          452.5   |       390.1    |   702.098  |     3.8793 | 2026-11-25     |         382.89  | STOP (gap)      |     14 |   -274.9  |        -1.14 |
 | AMZN     | Tecnología          | 2026-11-03      |          248.59  |       233.192  |   310.181  |    16.0088 | 2026-12-02     |         262.47  | TIEMPO          |     20 |    209.93 |         0.85 |
 | XOM      | Energía / Industria | 2026-11-09      |          162.792 |       153.313  |   200.712  |    26.089  | 2026-12-08     |         162.74  | TIEMPO          |     20 |    -14.11 |        -0.06 |
 | CVX      | Energía / Industria | 2026-11-11      |          212.32  |       201.613  |   255.147  |    23.2799 | 2026-12-10     |         210.08  | TIEMPO          |     20 |    -66.9  |        -0.27 |
 | MSFT     | Tecnología          | 2026-12-08      |          461.89  |       431.363  |   584      |     8.0326 | 2026-12-14     |         431.363 | STOP            |      4 |   -255.98 |        -1.04 |
-| MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-12-17     |         137.89  | FIN PERÍODO     |     17 |     76.02 |         0.32 |
-| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-12-17     |          54.24  | FIN PERÍODO     |     15 |    -98.64 |        -0.41 |
-| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-17     |         252.92  | FIN PERÍODO     |      3 |    -74.02 |        -0.31 |
-| BRK-B    | Financieras         | 2026-12-17      |          556.225 |       539.116  |   624.662  |    10.6835 | 2026-12-17     |         566.62  | FIN PERÍODO     |      0 |     93.06 |         0.51 |
+| MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-12-18     |         136.02  | FIN PERÍODO     |     18 |     26.24 |         0.11 |
+| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-12-18     |          55.37  | FIN PERÍODO     |     16 |    -17.08 |        -0.07 |
+| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-18     |         254.11  | FIN PERÍODO     |      4 |    -51.49 |        -0.22 |
+| BRK-B    | Financieras         | 2026-12-17      |          556.23  |       539.121  |   624.667  |    10.6834 | 2026-12-18     |         576.17  | FIN PERÍODO     |      1 |    194.88 |         1.07 |
+| AAPL     | Tecnología          | 2026-12-18      |          331.94  |       317.847  |   388.311  |    16.3184 | 2026-12-18     |         337.76  | FIN PERÍODO     |      0 |     78.58 |         0.34 |
