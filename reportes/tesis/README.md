@@ -6,28 +6,27 @@ Cada compra del agente, documentada el día de la decisión y seguida hasta el c
 
 | Decisión | Acción | Estado | Resultado | Veredicto |
 |---|---|---|---|---|
-| 24/11/2026 | [PANW](momentum/2026-11-24_PANW.md) | ABIERTA | +45,5% | ✔ firme: sigue entre las primeras. |
-| 24/11/2026 | [DOCU](momentum/2026-11-24_DOCU.md) | ABIERTA | -0,1% | ⚠ cayó al puesto #12: si sigue así, sale en la próxima revisión. |
-| 24/11/2026 | [COP](momentum/2026-11-24_COP.md) | ABIERTA | -1,2% | ◐ en zona de margen (puesto #9): se queda, pero perdió fuerza. |
+| 24/11/2026 | [PANW](momentum/2026-11-24_PANW.md) | ABIERTA | +45,4% | ✔ firme: sigue entre las primeras. |
+| 24/11/2026 | [DOCU](momentum/2026-11-24_DOCU.md) | ABIERTA | +1,3% | ⚠ cayó al puesto #15: si sigue así, sale en la próxima revisión. |
+| 24/11/2026 | [COP](momentum/2026-11-24_COP.md) | ABIERTA | +1,0% | ◐ en zona de margen (puesto #7): se queda, pero perdió fuerza. |
 | 26/10/2026 | [MRK](momentum/2026-10-26_MRK.md) | CERRADA | +1,1% | ✔ Tesis cumplida: ganó y le ganó a SPY. |
-| 25/09/2026 | [MRNA](momentum/2026-09-25_MRNA.md) | ABIERTA | +25,9% | ✔ firme: sigue entre las primeras. |
+| 25/09/2026 | [MRNA](momentum/2026-09-25_MRNA.md) | ABIERTA | +27,7% | ✔ firme: sigue entre las primeras. |
 | 25/09/2026 | [DELL](momentum/2026-09-25_DELL.md) | CERRADA | -51,6% | ✘ Tesis fallida: perdió plata. |
 | 25/09/2026 | [AMD](momentum/2026-09-25_AMD.md) | CERRADA | -38,9% | ✘ Tesis fallida: perdió plata. |
-| 25/09/2026 | [CRWD](momentum/2026-09-25_CRWD.md) | ABIERTA | +2,9% | ◐ en zona de margen (puesto #6): se queda, pero perdió fuerza. |
+| 25/09/2026 | [CRWD](momentum/2026-09-25_CRWD.md) | ABIERTA | +1,8% | ⚠ cayó al puesto #16: si sigue así, sale en la próxima revisión. |
 | 25/09/2026 | [SCCO](momentum/2026-09-25_SCCO.md) | CERRADA | -3,7% | ✘ Tesis fallida: perdió plata. |
 
 ## Swing
 
 | Decisión | Acción | Estado | Resultado | Veredicto |
 |---|---|---|---|---|
-| 21/12/2026 | [MSFT](swing/2026-12-21_MSFT.md) | PENDIENTE |  |  |
-| 17/12/2026 | [AAPL](swing/2026-12-17_AAPL.md) | ABIERTA | +3,0% (0,71R) | ⚠ cerró debajo de la media de 50. |
-| 16/12/2026 | [BRK-B](swing/2026-12-16_BRK-B.md) | ABIERTA | +3,9% (1,26R) | en curso, sin alertas. |
+| 17/12/2026 | [AAPL](swing/2026-12-17_AAPL.md) | ABIERTA | +2,9% (0,68R) | ⚠ cerró debajo de la media de 50. |
+| 16/12/2026 | [BRK-B](swing/2026-12-16_BRK-B.md) | ABIERTA | +5,0% (1,63R) | en curso, sin alertas. |
 | 11/12/2026 | [PYPL](swing/2026-12-11_PYPL.md) | CERRADA | -6,3% (-1,05R) | ✘ Tesis invalidada: tocó el stop (abrió debajo, con un salto). |
 | 11/12/2026 | [JNJ](swing/2026-12-11_JNJ.md) | ABIERTA | -0,6% (-0,13R) | ⚠ cerró debajo de la media de 50. |
 | 07/12/2026 | [MSFT](swing/2026-12-07_MSFT.md) | CERRADA | -6,6% (-1,04R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 23/11/2026 | [MSFT](swing/2026-11-23_MSFT.md) | CERRADA | -6,9% (-1,04R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
-| 20/11/2026 | [MRK](swing/2026-11-20_MRK.md) | ABIERTA | +1,1% (0,16R) | ⚠ cerró debajo de la media de 50. |
+| 20/11/2026 | [MRK](swing/2026-11-20_MRK.md) | CERRADA | +1,2% (0,13R) | ◐ No se materializó a tiempo: se vendió por plazo con 0,13R (a favor). |
 | 10/11/2026 | [CVX](swing/2026-11-10_CVX.md) | CERRADA | -1,1% (-0,27R) | ◐ No se materializó a tiempo: se vendió por plazo con -0,27R (en contra). |
 | 06/11/2026 | [AMD](swing/2026-11-06_AMD.md) | CERRADA | -15,5% (-1,02R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 06/11/2026 | [XOM](swing/2026-11-06_XOM.md) | CERRADA | -0,7% (-0,17R) | ◐ No se materializó a tiempo: se vendió por plazo con -0,17R (en contra). |
@@ -44,10 +43,11 @@ Cada compra del agente, documentada el día de la decisión y seguida hasta el c
 | 24/09/2026 | [JPM](swing/2026-09-24_JPM.md) | CERRADA | -4,0% (-1,07R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 | 24/09/2026 | [BAC](swing/2026-09-24_BAC.md) | CERRADA | -4,4% (-1,07R) | ✘ Tesis invalidada: tocó el stop; la pérdida quedó en lo planeado. |
 
-<details markdown="1"><summary>Señales que no se operaron (44)</summary>
+<details markdown="1"><summary>Señales que no se operaron (45)</summary>
 
 | Decisión | Acción | Motivo |
 |---|---|---|
+| 21/12/2026 | MSFT | máximo por sector (Tecnología) |
 | 18/12/2026 | MSFT | cartera llena (5 posiciones) |
 | 18/12/2026 | KO | cartera llena (5 posiciones) |
 | 18/12/2026 | WMT | cartera llena (5 posiciones) |
