@@ -1,6 +1,6 @@
 # Backtest – v4.1-retroceso-4R
 
-Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
+Período: 2017-07-13 → 2026-12-23 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
 
 ## Configuración actual
 
@@ -11,14 +11,14 @@ Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital in
 | r_promedio (expectancy) | 0.17 |
 | ganancia_prom_R | 1.57 |
 | perdida_prom_R | -0.97 |
-| profit_factor | 1.30 |
+| profit_factor | 1.31 |
 | dias_prom_en_posicion | 14.18 |
-| retorno_total | 142.9% |
+| retorno_total | 144.1% |
 | retorno_anual (CAGR) | 9.9% |
 | max_drawdown | -23.1% |
 | retorno/caida (MAR) | 0.43 |
 | exposicion_prom | 69.6% |
-| spy_retorno_anual | 14.0% |
+| spy_retorno_anual | 14.1% |
 | spy_max_drawdown | -33.7% |
 
 ## Retorno por año
@@ -34,7 +34,7 @@ Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 4.9% | 7.7% |
+| 2026 | 5.4% | 8.5% |
 
 ## Variantes de riesgo por operación
 
@@ -49,7 +49,7 @@ Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital in
 
 | Motivo | Operaciones | R promedio |
 |---|---|---|
-| FIN PERÍODO | 4 | 0.49 |
+| FIN PERÍODO | 4 | 0.62 |
 | OBJETIVO | 15 | 3.93 |
 | OBJETIVO (gap) | 7 | 4.68 |
 | STOP | 213 | -1.07 |
@@ -63,10 +63,10 @@ Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital in
 | China | 12 | 42% | 0.38 | 955 |
 | Consumo | 131 | 38% | 0.04 | -1,007 |
 | Energía / Industria | 63 | 41% | 0.11 | 1,497 |
-| Financieras | 86 | 48% | 0.15 | 2,050 |
+| Financieras | 86 | 48% | 0.15 | 2,063 |
 | Latam / Brasil | 86 | 43% | 0.17 | 1,363 |
-| Salud | 71 | 54% | 0.28 | 2,663 |
-| Tecnología | 188 | 47% | 0.22 | 6,736 |
+| Salud | 71 | 54% | 0.29 | 2,696 |
+| Tecnología | 188 | 47% | 0.22 | 6,809 |
 
 ## Últimas 10 operaciones
 
@@ -78,7 +78,7 @@ Período: 2017-07-13 → 2026-12-22 · Tickers con datos: 50 de 50 · Capital in
 | CVX      | Energía / Industria | 2026-11-11      |          212.32  |       201.613  |   255.147  |    23.2799 | 2026-12-10     |         210.08  | TIEMPO          |     20 |    -66.9  |        -0.27 |
 | MSFT     | Tecnología          | 2026-12-08      |          461.89  |       431.363  |   584      |     8.0326 | 2026-12-14     |         431.363 | STOP            |      4 |   -255.98 |        -1.04 |
 | MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-12-22     |         136.19  | TIEMPO          |     20 |     30.76 |         0.13 |
-| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-12-22     |          55.615 | FIN PERÍODO     |     18 |      0.61 |         0    |
-| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-22     |         254.42  | FIN PERÍODO     |      6 |    -45.62 |        -0.19 |
-| BRK-B    | Financieras         | 2026-12-17      |          556.23  |       539.121  |   624.667  |    10.6834 | 2026-12-22     |         584.17  | FIN PERÍODO     |      3 |    280.22 |         1.53 |
-| AAPL     | Tecnología          | 2026-12-18      |          331.72  |       317.627  |   388.091  |    16.3292 | 2026-12-22     |         341.54  | FIN PERÍODO     |      2 |    143.86 |         0.63 |
+| PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-12-23     |          56.42  | FIN PERÍODO     |     19 |     58.71 |         0.25 |
+| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-23     |         256.17  | FIN PERÍODO     |      7 |    -12.48 |        -0.05 |
+| BRK-B    | Financieras         | 2026-12-17      |          556.23  |       539.121  |   624.667  |    10.6834 | 2026-12-23     |         585.42  | FIN PERÍODO     |      4 |    293.55 |         1.61 |
+| AAPL     | Tecnología          | 2026-12-18      |          331.72  |       317.627  |   388.091  |    16.3292 | 2026-12-23     |         342.43  | FIN PERÍODO     |      3 |    158.37 |         0.69 |
