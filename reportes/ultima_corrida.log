@@ -5,11 +5,11 @@ Descargando precios...
   SPY        OK         4 velas
   SPY.BA     OK         1190 velas
   AAPL       OK         4 velas
-  AAPL.BA    OK         4 velas
+  AAPL.BA    OK         3 velas
   MSFT       OK         4 velas
-  MSFT.BA    OK         4 velas
+  MSFT.BA    OK         3 velas
   GOOGL      OK         4 velas
-  GOOGL.BA   OK         4 velas
+  GOOGL.BA   OK         3 velas
   AMZN       OK         4 velas
   AMZN.BA    OK         1657 velas
   NVDA       OK         4 velas
@@ -21,7 +21,7 @@ Descargando precios...
   AVGO       OK         4 velas
   AVGO.BA    OK         1 velas
   ORCL       OK         4 velas
-  ORCL.BA    OK         4 velas
+  ORCL.BA    OK         3 velas
   ADBE       OK         4 velas
   ADBE.BA    OK         1657 velas
   CRM        OK         4 velas
@@ -29,123 +29,123 @@ Descargando precios...
   AMD        OK         4 velas
   AMD.BA     OK         1503 velas
   INTC       OK         4 velas
-  INTC.BA    OK         4 velas
+  INTC.BA    OK         3 velas
   QCOM       OK         4 velas
-  QCOM.BA    OK         4 velas
+  QCOM.BA    OK         3 velas
   CSCO       OK         4 velas
-  CSCO.BA    OK         4 velas
+  CSCO.BA    OK         3 velas
   IBM        OK         4 velas
-  IBM.BA     OK         4 velas
+  IBM.BA     OK         3 velas
   TSM        OK         4 velas
-  TSM.BA     OK         4 velas
+  TSM.BA     OK         3 velas
   NFLX       OK         4 velas
   NFLX.BA    OK         1657 velas
-  UBER       OK         1920 velas
+  UBER       OK         1921 velas
   UBER.BA    OK         1080 velas
   PYPL       OK         4 velas
   PYPL.BA    OK         1884 velas
   MELI       OK         4 velas
-  MELI.BA    OK         4 velas
+  MELI.BA    OK         3 velas
   GLOB       OK         4 velas
   GLOB.BA    OK         1112 velas
-  NU         OK         1268 velas
+  NU         OK         1269 velas
   NU.BA      OK         678 velas
-  VIST       OK         1867 velas
+  VIST       OK         1868 velas
   VIST.BA    OK         1 velas
   PBR        OK         4 velas
   PBR.BA     OK         1 velas
   VALE       OK         4 velas
-  VALE.BA    OK         4 velas
+  VALE.BA    OK         3 velas
   JPM        OK         4 velas
-  JPM.BA     OK         4 velas
+  JPM.BA     OK         3 velas
   BAC        OK         4 velas
   BAC.BA     OK         1 velas
   C          OK         4 velas
-  C.BA       OK         4 velas
+  C.BA       OK         3 velas
   V          OK         4 velas
   V.BA       OK         1582 velas
   BRK-B      OK         4 velas
   BRKB.BA    OK         1420 velas
-  COIN       OK         1435 velas
+  COIN       OK         1436 velas
   COIN.BA    OK         1 velas
   MSTR       OK         4 velas
   MSTR.BA    OK         1081 velas
   KO         OK         4 velas
-  KO.BA      OK         4 velas
+  KO.BA      OK         3 velas
   PEP        OK         4 velas
-  PEP.BA     OK         4 velas
+  PEP.BA     OK         3 velas
   PG         OK         4 velas
-  PG.BA      OK         4 velas
+  PG.BA      OK         3 velas
   MCD        OK         4 velas
-  MCD.BA     OK         4 velas
+  MCD.BA     OK         3 velas
   WMT        OK         4 velas
-  WMT.BA     OK         4 velas
+  WMT.BA     OK         3 velas
   HD         OK         4 velas
-  HD.BA      OK         4 velas
+  HD.BA      OK         3 velas
   NKE        OK         4 velas
-  NKE.BA     OK         4 velas
+  NKE.BA     OK         3 velas
   DIS        OK         4 velas
-  DISN.BA    OK         4 velas
+  DISN.BA    OK         3 velas
   JNJ        OK         4 velas
-  JNJ.BA     OK         4 velas
+  JNJ.BA     OK         3 velas
   PFE        OK         4 velas
-  PFE.BA     OK         4 velas
+  PFE.BA     OK         3 velas
   MRK        OK         4 velas
-  MRK.BA     OK         4 velas
+  MRK.BA     OK         3 velas
   LLY        OK         4 velas
-  LLY.BA     OK         4 velas
+  LLY.BA     OK         3 velas
   XOM        OK         4 velas
-  XOM.BA     OK         4 velas
+  XOM.BA     OK         3 velas
   CVX        OK         4 velas
-  CVX.BA     OK         4 velas
+  CVX.BA     OK         3 velas
   CAT        OK         4 velas
-  CAT.BA     OK         4 velas
+  CAT.BA     OK         3 velas
   BA         OK         4 velas
-  BA.BA      OK         4 velas
+  BA.BA      OK         3 velas
   BABA       OK         4 velas
   BABA.BA    OK         1657 velas
   AAL        OK         4 velas
   AAL.BA     OK         1 velas
   ABBV       OK         4 velas
   ABBV.BA    OK         1107 velas
-  ABNB       OK         1519 velas
+  ABNB       OK         1520 velas
   ABNB.BA    OK         1081 velas
   ABT        OK         4 velas
-  ABT.BA     OK         4 velas
+  ABT.BA     OK         3 velas
   ACN        OK         4 velas
   ACN.BA     OK         666 velas
   ADI        OK         4 velas
-  ADI.BA     OK         4 velas
+  ADI.BA     OK         3 velas
   ADP        OK         4 velas
-  ADP.BA     OK         4 velas
+  ADP.BA     OK         3 velas
   AEM        OK         4 velas
   AEM.BA     OK         1491 velas
   AIG        OK         4 velas
-  AIG.BA     OK         4 velas
+  AIG.BA     OK         3 velas
   AMAT       OK         4 velas
-  AMAT.BA    OK         4 velas
+  AMAT.BA    OK         3 velas
   AMGN       OK         4 velas
-  AMGN.BA    OK         4 velas
+  AMGN.BA    OK         3 velas
   AMX        OK         4 velas
-  AMX.BA     OK         4 velas
+  AMX.BA     OK         3 velas
   ANET       OK         4 velas
   ANET.BA    OK         154 velas
   ARCO       OK         4 velas
   ARCO.BA    OK         1657 velas
-  ARM        OK         826 velas
+  ARM        OK         827 velas
   ARM.BA     OK         1 velas
   ASML       OK         4 velas
   ASML.BA    OK         396 velas
   AXP        OK         4 velas
-  AXP.BA     OK         4 velas
+  AXP.BA     OK         3 velas
   AZN        OK         4 velas
-  AZN.BA     OK         4 velas
+  AZN.BA     OK         3 velas
   B          OK         4 velas
   B.BA       OK         401 velas
   BBD        OK         4 velas
-  BBD.BA     OK         4 velas
+  BBD.BA     OK         3 velas
   BHP        OK         4 velas
-  BHP.BA     OK         4 velas
+  BHP.BA     OK         3 velas
   BIDU       OK         4 velas
   BIDU.BA    OK         1656 velas
   BKNG       OK         4 velas
@@ -153,63 +153,63 @@ Descargando precios...
   BKR        OK         4 velas
   BKR.BA     OK         1 velas
   BMY        OK         4 velas
-  BMY.BA     OK         4 velas
+  BMY.BA     OK         3 velas
   BP         OK         4 velas
-  BP.BA      OK         4 velas
+  BP.BA      OK         3 velas
   BX         OK         4 velas
   BX.BA      OK         230 velas
-  CAAP       OK         2239 velas
+  CAAP       OK         2240 velas
   CAAP.BA    OK         1 velas
   CAH        OK         4 velas
-  CAH.BA     OK         4 velas
+  CAH.BA     OK         3 velas
   CCL        OK         4 velas
   CCL.BA     OK         640 velas
-  CEG        OK         1241 velas
+  CEG        OK         1242 velas
   CEG.BA     OK         398 velas
   CL         OK         4 velas
-  CL.BA      OK         4 velas
+  CL.BA      OK         3 velas
   COP        OK         4 velas
   COP.BA     OK         153 velas
   COST       OK         4 velas
-  COST.BA    OK         4 velas
-  CRWD       OK         1898 velas
+  COST.BA    OK         3 velas
+  CRWD       OK         1899 velas
   CRWD.BA    OK         154 velas
   CVS        OK         4 velas
   CVS.BA     OK         667 velas
   DAL        OK         4 velas
   DAL.BA     OK         664 velas
   DE         OK         4 velas
-  DE.BA      OK         4 velas
+  DE.BA      OK         3 velas
   DELL       OK         4 velas
   DELL.BA    OK         80 velas
   DHR        OK         4 velas
   DHR.BA     OK         1 velas
-  DOCU       OK         2180 velas
+  DOCU       OK         2181 velas
   DOCU.BA    OK         1 velas
   EA         OK         1 velas
   EA.BA      OK         1 velas
   EBAY       OK         4 velas
-  EBAY.BA    OK         4 velas
+  EBAY.BA    OK         3 velas
   ETSY       OK         4 velas
   ETSY.BA    OK         1 velas
   F          OK         4 velas
   F.BA       OK         1081 velas
   FCX        OK         4 velas
-  FCX.BA     OK         4 velas
+  FCX.BA     OK         3 velas
   FDX        OK         4 velas
-  FDX.BA     OK         4 velas
+  FDX.BA     OK         3 velas
   FSLR       OK         4 velas
-  FSLR.BA    OK         4 velas
+  FSLR.BA    OK         3 velas
   GE         OK         4 velas
-  GE.BA      OK         4 velas
-  GEV        OK         692 velas
+  GE.BA      OK         3 velas
+  GEV        OK         693 velas
   GEV.BA     OK         80 velas
   GGB        OK         4 velas
   GGB.BA     OK         1656 velas
   GILD       OK         4 velas
   GILD.BA    OK         1657 velas
   GLW        OK         4 velas
-  GLW.BA     OK         4 velas
+  GLW.BA     OK         3 velas
   GM         OK         4 velas
   GM.BA      OK         1 velas
   GS         OK         4 velas
@@ -217,19 +217,19 @@ Descargando precios...
   HAL        OK         4 velas
   HAL.BA     OK         1 velas
   HMC        OK         4 velas
-  HMC.BA     OK         4 velas
+  HMC.BA     OK         3 velas
   HON        OK         4 velas
-  HON.BA     OK         4 velas
-  HOOD       OK         1361 velas
+  HON.BA     OK         3 velas
+  HOOD       OK         1362 velas
   HOOD.BA    OK         276 velas
   HPQ        OK         4 velas
-  HPQ.BA     OK         4 velas
+  HPQ.BA     OK         3 velas
   HSBC       OK         4 velas
-  HSBC.BA    OK         4 velas
+  HSBC.BA    OK         3 velas
   IBKR       OK         4 velas
   IBKR.BA    OK         79 velas
   INFY       OK         4 velas
-  INFY.BA    OK         4 velas
+  INFY.BA    OK         3 velas
   ISRG       OK         4 velas
   ISRG.BA    OK         1 velas
   ITUB       OK         4 velas
@@ -239,15 +239,15 @@ Descargando precios...
   KLAC       OK         4 velas
   KLAC.BA    OK         80 velas
   KMB        OK         4 velas
-  KMB.BA     OK         4 velas
+  KMB.BA     OK         3 velas
   LIN        OK         4 velas
   LIN.BA     OK         78 velas
   LMT        OK         4 velas
-  LMT.BA     OK         4 velas
+  LMT.BA     OK         3 velas
   LRCX       OK         4 velas
   LRCX.BA    OK         1 velas
   LVS        OK         4 velas
-  LVS.BA     OK         4 velas
+  LVS.BA     OK         3 velas
   MA         OK         4 velas
   MA.BA      OK         1 velas
   MDLZ       OK         4 velas$BA.C.BA: possibly delisted; no timezone found
@@ -257,12 +257,12 @@ Descargando precios...
 
   MDLZ.BA    OK         666 velas
   MDT        OK         4 velas
-  MDT.BA     OK         4 velas
+  MDT.BA     OK         3 velas
   MMM        OK         4 velas
-  MMM.BA     OK         4 velas
+  MMM.BA     OK         3 velas
   MO         OK         4 velas
-  MO.BA      OK         4 velas
-  MRNA       OK         2025 velas
+  MO.BA      OK         3 velas
+  MRNA       OK         2026 velas
   MRNA.BA    OK         648 velas
   MRVL       OK         4 velas
   MRVL.BA    OK         679 velas
@@ -273,501 +273,501 @@ Descargando precios...
   NEE        OK         4 velas
   NEE.BA     OK         153 velas
   NEM        OK         4 velas
-  NEM.BA     OK         4 velas
-  NIO        OK         2085 velas
+  NEM.BA     OK         3 velas
+  NIO        OK         2086 velas
   NIO.BA     OK         1 velas
   NOW        OK         4 velas
   NOW.BA     OK         393 velas
   NTES       OK         4 velas
   NTES.BA    OK         1 velas
   NUE        OK         4 velas
-  NUE.BA     OK         4 velas
+  NUE.BA     OK         3 velas
   NVO        OK         4 velas
   NVO.BA     OK         150 velas
   NVS        OK         4 velas
-  NVS.BA     OK         4 velas
+  NVS.BA     OK         3 velas
   OXY        OK         4 velas
   OXY.BA     OK         1081 velas
   PANW       OK         4 velas
   PANW.BA    OK         1076 velas
   PAAS       OK         4 velas
   PAAS.BA    OK         1421 velas
-  PAGS       OK         2245 velas
+  PAGS       OK         2246 velas
   PAGS.BA    OK         1 velas
-  PDD        OK         2118 velas
+  PDD        OK         2119 velas
   PDD.BA     OK         397 velas
-  PINS       OK         1935 velas
+  PINS       OK         1936 velas
   PINS.BA    OK         573 velas
-  PLTR       OK         1569 velas
+  PLTR       OK         1570 velas
   PLTR.BA    OK         675 velas
   PM         OK         4 velas
   PM.BA      OK         640 velas
   RACE       OK         4 velas
   RACE.BA    OK         666 velas
-  RBLX       OK         1459 velas
+  RBLX       OK         1460 velas
   RBLX.BA    OK         1081 velas
   RIO        OK         4 velas
-  RIO.BA     OK         4 velas
+  RIO.BA     OK         3 velas
   ROKU       OK         1 velas
   ROKU.BA    OK         1 velas
   RTX        OK         4 velas
-  RTX.BA     OK         4 velas
+  RTX.BA     OK         3 velas
   SAP        OK         4 velas
-  SAP.BA     OK         4 velas
+  SAP.BA     OK         3 velas
   SBUX       OK         4 velas
-  SBUX.BA    OK         4 velas
+  SBUX.BA    OK         3 velas
   SCCO       OK         4 velas
-  SCCO.BA    OK         4 velas
+  SCCO.BA    OK         3 velas
   SCHW       OK         4 velas
   SCHW.BA    OK         1 velas
-  SE         OK         2309 velas
+  SE         OK         2310 velas
   SE.BA      OK         1 velas
   SHEL       OK         4 velas
-  SHEL.BA    OK         4 velas
+  SHEL.BA    OK         3 velas
   SHOP       OK         4 velas
   SHOP.BA    OK         1 velas
   SLB        OK         4 velas
-  SLB.BA     OK         4 velas
-  SNAP       OK         2471 velas
+  SLB.BA     OK         3 velas
+  SNAP       OK         2472 velas
   SNAP.BA    OK         1682 velas
-  SNOW       OK         1579 velas
+  SNOW       OK         1580 velas
   SNOW.BA    OK         1 velas
   SONY       OK         4 velas
-  SONY.BA    OK         4 velas
+  SONY.BA    OK         3 velas
   SPGI       OK         4 velas
   SPGI.BA    OK         921 velas
-  SPOT       OK         2198 velas
+  SPOT       OK         2199 velas
   SPOT.BA    OK         1418 velas
-  STNE       OK         2054 velas
+  STNE       OK         2055 velas
   STNE.BA    OK         674 velas
   T          OK         4 velas
-  T.BA       OK         4 velas
+  T.BA       OK         3 velas
   TGT        OK         4 velas
   TGT.BA     OK         1632 velas
   TM         OK         4 velas
-  TM.BA      OK         4 velas
+  TM.BA      OK         3 velas
   TMO        OK         4 velas
   TMO.BA     OK         1611 velas
   TMUS       OK         4 velas
   TMUS.BA    OK         549 velas
   TTE        OK         4 velas
-  TTE.BA     OK         4 velas
+  TTE.BA     OK         3 velas
   TXN        OK         4 velas
-  TXN.BA     OK         4 velas
+  TXN.BA     OK         3 velas
   UAL        OK         4 velas
   UAL.BA     OK         1066 velas
   UNH        OK         4 velas
   UNH.BA     OK         1 velas
   UNP        OK         4 velas
   UNP.BA     OK         1 velas
-  UPST       OK         1515 velas
+  UPST       OK         1516 velas
   UPST.BA    OK         1081 velas
   USB        OK         4 velas
-  USB.BA     OK         4 velas
+  USB.BA     OK         3 velas
   VZ         OK         4 velas
-  VZ.BA      OK         4 velas
+  VZ.BA      OK         3 velas
   WFC        OK         4 velas
-  WFC.BA     OK         4 velas
-  XP         OK         1771 velas
+  WFC.BA     OK         3 velas
+  XP         OK         1772 velas
   XP.BA      OK         1 velas
-  XPEV       OK         1592 velas
+  XPEV       OK         1593 velas
   XPEV.BA    OK         397 velas
-  ZM         OK         1935 velas
+  ZM         OK         1936 velas
   ZM.BA      OK         1 velas
   TEN        OK         4 velas
   TEN.BA     OK         1 velas
   TXR        OK         4 velas
-  TXR.BA     OK         4 velas
+  TXR.BA     OK         3 velas
   BA.C.BA    SIN DATOS  0 velas
-  BA-C.BA    OK         4 velas
+  BA-C.BA    OK         3 velas
 
 Resumen de la base:
-  AAL         2579 velas  2016-09-26 -> 2026-12-29
+  AAL         2580 velas  2016-09-26 -> 2026-12-30
   AAL.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  AAPL        2579 velas  2016-09-26 -> 2026-12-29
+  AAPL        2580 velas  2016-09-26 -> 2026-12-30
   AAPL.BA     2507 velas  2016-09-26 -> 2026-12-30
-  ABBV        2579 velas  2016-09-26 -> 2026-12-29
+  ABBV        2580 velas  2016-09-26 -> 2026-12-30
   ABBV.BA     1112 velas  2022-06-22 -> 2026-12-30
-  ABNB        1519 velas  2020-12-10 -> 2026-12-29
+  ABNB        1520 velas  2020-12-10 -> 2026-12-30
   ABNB.BA     1081 velas  2022-07-26 -> 2026-12-30
-  ABT         2579 velas  2016-09-26 -> 2026-12-29
+  ABT         2580 velas  2016-09-26 -> 2026-12-30
   ABT.BA      2507 velas  2016-09-27 -> 2026-12-30
-  ACN         2579 velas  2016-09-26 -> 2026-12-29
+  ACN         2580 velas  2016-09-26 -> 2026-12-30
   ACN.BA       666 velas  2024-04-10 -> 2026-12-30
-  ADBE        2579 velas  2016-09-26 -> 2026-12-29
+  ADBE        2580 velas  2016-09-26 -> 2026-12-30
   ADBE.BA     1662 velas  2020-03-12 -> 2026-12-30
-  ADI         2579 velas  2016-09-26 -> 2026-12-29
+  ADI         2580 velas  2016-09-26 -> 2026-12-30
   ADI.BA      2507 velas  2016-09-27 -> 2026-12-30
-  ADP         2579 velas  2016-09-26 -> 2026-12-29
+  ADP         2580 velas  2016-09-26 -> 2026-12-30
   ADP.BA      2507 velas  2016-09-27 -> 2026-12-30
-  AEM         2579 velas  2016-09-26 -> 2026-12-29
+  AEM         2580 velas  2016-09-26 -> 2026-12-30
   AEM.BA      1496 velas  2020-11-17 -> 2026-12-30
-  AIG         2579 velas  2016-09-26 -> 2026-12-29
+  AIG         2580 velas  2016-09-26 -> 2026-12-30
   AIG.BA      2507 velas  2016-09-27 -> 2026-12-30
-  AMAT        2579 velas  2016-09-26 -> 2026-12-29
+  AMAT        2580 velas  2016-09-26 -> 2026-12-30
   AMAT.BA     2507 velas  2016-09-27 -> 2026-12-30
-  AMD         2579 velas  2016-09-26 -> 2026-12-29
+  AMD         2580 velas  2016-09-26 -> 2026-12-30
   AMD.BA      1508 velas  2020-10-30 -> 2026-12-30
-  AMGN        2579 velas  2016-09-26 -> 2026-12-29
+  AMGN        2580 velas  2016-09-26 -> 2026-12-30
   AMGN.BA     2507 velas  2016-09-27 -> 2026-12-30
-  AMX         2579 velas  2016-09-26 -> 2026-12-29
+  AMX         2580 velas  2016-09-26 -> 2026-12-30
   AMX.BA      2506 velas  2016-09-27 -> 2026-12-30
-  AMZN        2579 velas  2016-09-26 -> 2026-12-29
+  AMZN        2580 velas  2016-09-26 -> 2026-12-30
   AMZN.BA     1662 velas  2020-03-12 -> 2026-12-30
-  ANET        2579 velas  2016-09-26 -> 2026-12-29
+  ANET        2580 velas  2016-09-26 -> 2026-12-30
   ANET.BA      154 velas  2026-05-15 -> 2026-12-30  <-- revisar
-  ARCO        2579 velas  2016-09-26 -> 2026-12-29
+  ARCO        2580 velas  2016-09-26 -> 2026-12-30
   ARCO.BA     1662 velas  2020-03-12 -> 2026-12-30
-  ARM          826 velas  2023-09-14 -> 2026-12-29
+  ARM          827 velas  2023-09-14 -> 2026-12-30
   ARM.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  ASML        2579 velas  2016-09-26 -> 2026-12-29
+  ASML        2580 velas  2016-09-26 -> 2026-12-30
   ASML.BA      396 velas  2025-05-19 -> 2026-12-30
-  AVGO        2579 velas  2016-09-26 -> 2026-12-29
+  AVGO        2580 velas  2016-09-26 -> 2026-12-30
   AVGO.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  AXP         2579 velas  2016-09-26 -> 2026-12-29
+  AXP         2580 velas  2016-09-26 -> 2026-12-30
   AXP.BA      2507 velas  2016-09-27 -> 2026-12-30
-  AZN         2579 velas  2016-09-26 -> 2026-12-29
+  AZN         2580 velas  2016-09-26 -> 2026-12-30
   AZN.BA      2506 velas  2016-09-27 -> 2026-12-30
-  B           2579 velas  2016-09-26 -> 2026-12-29
+  B           2580 velas  2016-09-26 -> 2026-12-30
   B.BA         401 velas  2025-05-13 -> 2026-12-30
-  BA          2579 velas  2016-09-26 -> 2026-12-29
+  BA          2580 velas  2016-09-26 -> 2026-12-30
   BA-C.BA     2507 velas  2016-09-27 -> 2026-12-30
   BA.BA       2508 velas  2016-09-26 -> 2026-12-30
-  BABA        2579 velas  2016-09-26 -> 2026-12-29
+  BABA        2580 velas  2016-09-26 -> 2026-12-30
   BABA.BA     1662 velas  2020-03-12 -> 2026-12-30
-  BAC         2579 velas  2016-09-26 -> 2026-12-29
+  BAC         2580 velas  2016-09-26 -> 2026-12-30
   BAC.BA        17 velas  2026-09-22 -> 2026-12-23  <-- revisar
-  BBD         2579 velas  2016-09-26 -> 2026-12-29
+  BBD         2580 velas  2016-09-26 -> 2026-12-30
   BBD.BA      2507 velas  2016-09-27 -> 2026-12-30
-  BHP         2579 velas  2016-09-26 -> 2026-12-29
+  BHP         2580 velas  2016-09-26 -> 2026-12-30
   BHP.BA      2507 velas  2016-09-27 -> 2026-12-30
-  BIDU        2579 velas  2016-09-26 -> 2026-12-29
+  BIDU        2580 velas  2016-09-26 -> 2026-12-30
   BIDU.BA     1661 velas  2020-03-13 -> 2026-12-30
-  BKNG        2579 velas  2016-09-26 -> 2026-12-29
+  BKNG        2580 velas  2016-09-26 -> 2026-12-30
   BKNG.BA      624 velas  2024-04-22 -> 2026-12-30
-  BKR         2579 velas  2016-09-26 -> 2026-12-29
+  BKR         2580 velas  2016-09-26 -> 2026-12-30
   BKR.BA        61 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  BMY         2579 velas  2016-09-26 -> 2026-12-29
+  BMY         2580 velas  2016-09-26 -> 2026-12-30
   BMY.BA      2507 velas  2016-09-27 -> 2026-12-30
-  BP          2579 velas  2016-09-26 -> 2026-12-29
+  BP          2580 velas  2016-09-26 -> 2026-12-30
   BP.BA       2507 velas  2016-09-27 -> 2026-12-30
-  BRK-B       2579 velas  2016-09-26 -> 2026-12-29
+  BRK-B       2580 velas  2016-09-26 -> 2026-12-30
   BRKB.BA     1425 velas  2021-03-09 -> 2026-12-30
-  BX          2579 velas  2016-09-26 -> 2026-12-29
+  BX          2580 velas  2016-09-26 -> 2026-12-30
   BX.BA        230 velas  2026-01-20 -> 2026-12-30
-  C           2579 velas  2016-09-26 -> 2026-12-29
+  C           2580 velas  2016-09-26 -> 2026-12-30
   C.BA        2508 velas  2016-09-26 -> 2026-12-30
-  CAAP        2239 velas  2018-02-01 -> 2026-12-29
+  CAAP        2240 velas  2018-02-01 -> 2026-12-30
   CAAP.BA       61 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  CAH         2579 velas  2016-09-26 -> 2026-12-29
+  CAH         2580 velas  2016-09-26 -> 2026-12-30
   CAH.BA      2507 velas  2016-09-27 -> 2026-12-30
-  CAT         2579 velas  2016-09-26 -> 2026-12-29
+  CAT         2580 velas  2016-09-26 -> 2026-12-30
   CAT.BA      2508 velas  2016-09-26 -> 2026-12-30
-  CCL         2579 velas  2016-09-26 -> 2026-12-29
+  CCL         2580 velas  2016-09-26 -> 2026-12-30
   CCL.BA       640 velas  2024-04-17 -> 2026-12-30
-  CEG         1241 velas  2022-01-19 -> 2026-12-29
+  CEG         1242 velas  2022-01-19 -> 2026-12-30
   CEG.BA       398 velas  2025-05-16 -> 2026-12-30
-  CL          2579 velas  2016-09-26 -> 2026-12-29
+  CL          2580 velas  2016-09-26 -> 2026-12-30
   CL.BA       2507 velas  2016-09-27 -> 2026-12-30
-  COIN        1435 velas  2021-04-14 -> 2026-12-29
+  COIN        1436 velas  2021-04-14 -> 2026-12-30
   COIN.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  COP         2579 velas  2016-09-26 -> 2026-12-29
+  COP         2580 velas  2016-09-26 -> 2026-12-30
   COP.BA       153 velas  2026-05-18 -> 2026-12-30  <-- revisar
-  COST        2579 velas  2016-09-26 -> 2026-12-29
+  COST        2580 velas  2016-09-26 -> 2026-12-30
   COST.BA     2507 velas  2016-09-27 -> 2026-12-30
-  CRM         2579 velas  2016-09-26 -> 2026-12-29
+  CRM         2580 velas  2016-09-26 -> 2026-12-30
   CRM.BA      1661 velas  2020-03-13 -> 2026-12-30
-  CRWD        1898 velas  2019-06-12 -> 2026-12-29
+  CRWD        1899 velas  2019-06-12 -> 2026-12-30
   CRWD.BA      154 velas  2026-05-15 -> 2026-12-30  <-- revisar
-  CSCO        2579 velas  2016-09-26 -> 2026-12-29
+  CSCO        2580 velas  2016-09-26 -> 2026-12-30
   CSCO.BA     2507 velas  2016-09-26 -> 2026-12-30
-  CVS         2579 velas  2016-09-26 -> 2026-12-29
+  CVS         2580 velas  2016-09-26 -> 2026-12-30
   CVS.BA       667 velas  2024-04-10 -> 2026-12-30
-  CVX         2579 velas  2016-09-26 -> 2026-12-29
+  CVX         2580 velas  2016-09-26 -> 2026-12-30
   CVX.BA      2508 velas  2016-09-26 -> 2026-12-30
-  DAL         2579 velas  2016-09-26 -> 2026-12-29
+  DAL         2580 velas  2016-09-26 -> 2026-12-30
   DAL.BA       664 velas  2024-04-10 -> 2026-12-30
-  DE          2579 velas  2016-09-26 -> 2026-12-29
+  DE          2580 velas  2016-09-26 -> 2026-12-30
   DE.BA       2507 velas  2016-09-27 -> 2026-12-30
-  DELL        2579 velas  2016-09-26 -> 2026-12-29
+  DELL        2580 velas  2016-09-26 -> 2026-12-30
   DELL.BA       80 velas  2026-09-02 -> 2026-12-30  <-- revisar
-  DHR         2579 velas  2016-09-26 -> 2026-12-29
+  DHR         2580 velas  2016-09-26 -> 2026-12-30
   DHR.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  DIS         2579 velas  2016-09-26 -> 2026-12-29
+  DIS         2580 velas  2016-09-26 -> 2026-12-30
   DISN.BA     2508 velas  2016-09-26 -> 2026-12-30
-  DOCU        2180 velas  2018-04-27 -> 2026-12-29
+  DOCU        2181 velas  2018-04-27 -> 2026-12-30
   DOCU.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
   EA             1 velas  2026-08-04 -> 2026-08-04  <-- revisar
   EA.BA          1 velas  2026-08-03 -> 2026-08-03  <-- revisar
-  EBAY        2579 velas  2016-09-26 -> 2026-12-29
+  EBAY        2580 velas  2016-09-26 -> 2026-12-30
   EBAY.BA     2507 velas  2016-09-27 -> 2026-12-30
-  ETSY        2579 velas  2016-09-26 -> 2026-12-29
+  ETSY        2580 velas  2016-09-26 -> 2026-12-30
   ETSY.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  F           2579 velas  2016-09-26 -> 2026-12-29
+  F           2580 velas  2016-09-26 -> 2026-12-30
   F.BA        1081 velas  2022-07-26 -> 2026-12-30
-  FCX         2579 velas  2016-09-26 -> 2026-12-29
+  FCX         2580 velas  2016-09-26 -> 2026-12-30
   FCX.BA      2507 velas  2016-09-27 -> 2026-12-30
-  FDX         2579 velas  2016-09-26 -> 2026-12-29
+  FDX         2580 velas  2016-09-26 -> 2026-12-30
   FDX.BA      2507 velas  2016-09-27 -> 2026-12-30
-  FSLR        2579 velas  2016-09-26 -> 2026-12-29
+  FSLR        2580 velas  2016-09-26 -> 2026-12-30
   FSLR.BA     2507 velas  2016-09-27 -> 2026-12-30
-  GE          2579 velas  2016-09-26 -> 2026-12-29
+  GE          2580 velas  2016-09-26 -> 2026-12-30
   GE.BA       2507 velas  2016-09-27 -> 2026-12-30
-  GEV          692 velas  2024-03-27 -> 2026-12-29
+  GEV          693 velas  2024-03-27 -> 2026-12-30
   GEV.BA        80 velas  2026-09-02 -> 2026-12-30  <-- revisar
-  GGB         2579 velas  2016-09-26 -> 2026-12-29
+  GGB         2580 velas  2016-09-26 -> 2026-12-30
   GGB.BA      1661 velas  2020-03-13 -> 2026-12-30
-  GILD        2579 velas  2016-09-26 -> 2026-12-29
+  GILD        2580 velas  2016-09-26 -> 2026-12-30
   GILD.BA     1662 velas  2020-03-12 -> 2026-12-30
-  GLOB        2579 velas  2016-09-26 -> 2026-12-29
+  GLOB        2580 velas  2016-09-26 -> 2026-12-30
   GLOB.BA     1117 velas  2022-06-13 -> 2026-12-30
-  GLW         2579 velas  2016-09-26 -> 2026-12-29
+  GLW         2580 velas  2016-09-26 -> 2026-12-30
   GLW.BA      2507 velas  2016-09-27 -> 2026-12-30
-  GM          2579 velas  2016-09-26 -> 2026-12-29
+  GM          2580 velas  2016-09-26 -> 2026-12-30
   GM.BA         62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  GOOGL       2579 velas  2016-09-26 -> 2026-12-29
+  GOOGL       2580 velas  2016-09-26 -> 2026-12-30
   GOOGL.BA    2508 velas  2016-09-26 -> 2026-12-30
-  GS          2579 velas  2016-09-26 -> 2026-12-29
+  GS          2580 velas  2016-09-26 -> 2026-12-30
   GS.BA       1891 velas  2019-04-04 -> 2026-12-30
-  HAL         2579 velas  2016-09-26 -> 2026-12-29
+  HAL         2580 velas  2016-09-26 -> 2026-12-30
   HAL.BA        60 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  HD          2579 velas  2016-09-26 -> 2026-12-29
+  HD          2580 velas  2016-09-26 -> 2026-12-30
   HD.BA       2508 velas  2016-09-26 -> 2026-12-30
-  HMC         2579 velas  2016-09-26 -> 2026-12-29
+  HMC         2580 velas  2016-09-26 -> 2026-12-30
   HMC.BA      2506 velas  2016-09-27 -> 2026-12-30
-  HON         2579 velas  2016-09-26 -> 2026-12-29
+  HON         2580 velas  2016-09-26 -> 2026-12-30
   HON.BA      2507 velas  2016-09-27 -> 2026-12-30
-  HOOD        1361 velas  2021-07-29 -> 2026-12-29
+  HOOD        1362 velas  2021-07-29 -> 2026-12-30
   HOOD.BA      276 velas  2025-11-11 -> 2026-12-30
-  HPQ         2579 velas  2016-09-26 -> 2026-12-29
+  HPQ         2580 velas  2016-09-26 -> 2026-12-30
   HPQ.BA      2507 velas  2016-09-27 -> 2026-12-30
-  HSBC        2579 velas  2016-09-26 -> 2026-12-29
+  HSBC        2580 velas  2016-09-26 -> 2026-12-30
   HSBC.BA     2506 velas  2016-09-27 -> 2026-12-30
-  IBKR        2579 velas  2016-09-26 -> 2026-12-29
+  IBKR        2580 velas  2016-09-26 -> 2026-12-30
   IBKR.BA       79 velas  2026-09-03 -> 2026-12-30  <-- revisar
-  IBM         2579 velas  2016-09-26 -> 2026-12-29
+  IBM         2580 velas  2016-09-26 -> 2026-12-30
   IBM.BA      2508 velas  2016-09-26 -> 2026-12-30
-  INFY        2579 velas  2016-09-26 -> 2026-12-29
+  INFY        2580 velas  2016-09-26 -> 2026-12-30
   INFY.BA     2507 velas  2016-09-27 -> 2026-12-30
-  INTC        2579 velas  2016-09-26 -> 2026-12-29
+  INTC        2580 velas  2016-09-26 -> 2026-12-30
   INTC.BA     2508 velas  2016-09-26 -> 2026-12-30
-  ISRG        2579 velas  2016-09-26 -> 2026-12-29
+  ISRG        2580 velas  2016-09-26 -> 2026-12-30
   ISRG.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  ITUB        2579 velas  2016-09-26 -> 2026-12-29
+  ITUB        2580 velas  2016-09-26 -> 2026-12-30
   ITUB.BA     1830 velas  2019-07-05 -> 2026-12-30
-  JD          2579 velas  2016-09-26 -> 2026-12-29
+  JD          2580 velas  2016-09-26 -> 2026-12-30
   JD.BA       1661 velas  2020-03-13 -> 2026-12-30
-  JNJ         2579 velas  2016-09-26 -> 2026-12-29
+  JNJ         2580 velas  2016-09-26 -> 2026-12-30
   JNJ.BA      2508 velas  2016-09-26 -> 2026-12-30
-  JPM         2579 velas  2016-09-26 -> 2026-12-29
+  JPM         2580 velas  2016-09-26 -> 2026-12-30
   JPM.BA      2508 velas  2016-09-26 -> 2026-12-30
-  KLAC        2579 velas  2016-09-26 -> 2026-12-29
+  KLAC        2580 velas  2016-09-26 -> 2026-12-30
   KLAC.BA       80 velas  2026-09-02 -> 2026-12-30  <-- revisar
-  KMB         2579 velas  2016-09-26 -> 2026-12-29
+  KMB         2580 velas  2016-09-26 -> 2026-12-30
   KMB.BA      2507 velas  2016-09-27 -> 2026-12-30
-  KO          2579 velas  2016-09-26 -> 2026-12-29
+  KO          2580 velas  2016-09-26 -> 2026-12-30
   KO.BA       2508 velas  2016-09-26 -> 2026-12-30
-  LIN         2579 velas  2016-09-26 -> 2026-12-29
+  LIN         2580 velas  2016-09-26 -> 2026-12-30
   LIN.BA        78 velas  2026-09-03 -> 2026-12-30  <-- revisar
-  LLY         2579 velas  2016-09-26 -> 2026-12-29
+  LLY         2580 velas  2016-09-26 -> 2026-12-30
   LLY.BA      2508 velas  2016-09-26 -> 2026-12-30
-  LMT         2579 velas  2016-09-26 -> 2026-12-29
+  LMT         2580 velas  2016-09-26 -> 2026-12-30
   LMT.BA      2507 velas  2016-09-27 -> 2026-12-30
-  LRCX        2579 velas  2016-09-26 -> 2026-12-29
+  LRCX        2580 velas  2016-09-26 -> 2026-12-30
   LRCX.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  LVS         2579 velas  2016-09-26 -> 2026-12-29
+  LVS         2580 velas  2016-09-26 -> 2026-12-30
   LVS.BA      2506 velas  2016-09-27 -> 2026-12-30
-  MA          2579 velas  2016-09-26 -> 2026-12-29
+  MA          2580 velas  2016-09-26 -> 2026-12-30
   MA.BA         62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  MCD         2579 velas  2016-09-26 -> 2026-12-29
+  MCD         2580 velas  2016-09-26 -> 2026-12-30
   MCD.BA      2508 velas  2016-09-26 -> 2026-12-30
-  MDLZ        2579 velas  2016-09-26 -> 2026-12-29
+  MDLZ        2580 velas  2016-09-26 -> 2026-12-30
   MDLZ.BA      666 velas  2024-04-10 -> 2026-12-30
-  MDT         2579 velas  2016-09-26 -> 2026-12-29
+  MDT         2580 velas  2016-09-26 -> 2026-12-30
   MDT.BA      2507 velas  2016-09-27 -> 2026-12-30
-  MELI        2579 velas  2016-09-26 -> 2026-12-29
+  MELI        2580 velas  2016-09-26 -> 2026-12-30
   MELI.BA     2507 velas  2016-09-26 -> 2026-12-30
-  META        2579 velas  2016-09-26 -> 2026-12-29
+  META        2580 velas  2016-09-26 -> 2026-12-30
   META.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  MMM         2579 velas  2016-09-26 -> 2026-12-29
+  MMM         2580 velas  2016-09-26 -> 2026-12-30
   MMM.BA      2507 velas  2016-09-27 -> 2026-12-30
-  MO          2579 velas  2016-09-26 -> 2026-12-29
+  MO          2580 velas  2016-09-26 -> 2026-12-30
   MO.BA       2507 velas  2016-09-27 -> 2026-12-30
-  MRK         2579 velas  2016-09-26 -> 2026-12-29
+  MRK         2580 velas  2016-09-26 -> 2026-12-30
   MRK.BA      2508 velas  2016-09-26 -> 2026-12-30
-  MRNA        2025 velas  2018-12-07 -> 2026-12-29
+  MRNA        2026 velas  2018-12-07 -> 2026-12-30
   MRNA.BA      648 velas  2024-05-07 -> 2026-12-30
-  MRVL        2579 velas  2016-09-26 -> 2026-12-29
+  MRVL        2580 velas  2016-09-26 -> 2026-12-30
   MRVL.BA      679 velas  2024-03-18 -> 2026-12-30
-  MS          2579 velas  2016-09-26 -> 2026-12-29
+  MS          2580 velas  2016-09-26 -> 2026-12-30
   MS.BA         80 velas  2026-09-02 -> 2026-12-30  <-- revisar
-  MSFT        2579 velas  2016-09-26 -> 2026-12-29
+  MSFT        2580 velas  2016-09-26 -> 2026-12-30
   MSFT.BA     2508 velas  2016-09-26 -> 2026-12-30
-  MSTR        2579 velas  2016-09-26 -> 2026-12-29
+  MSTR        2580 velas  2016-09-26 -> 2026-12-30
   MSTR.BA     1081 velas  2022-07-26 -> 2026-12-30
-  MU          2579 velas  2016-09-26 -> 2026-12-29
+  MU          2580 velas  2016-09-26 -> 2026-12-30
   MU.BA       1077 velas  2022-07-26 -> 2026-12-30
-  NEE         2579 velas  2016-09-26 -> 2026-12-29
+  NEE         2580 velas  2016-09-26 -> 2026-12-30
   NEE.BA       153 velas  2026-05-18 -> 2026-12-30  <-- revisar
-  NEM         2579 velas  2016-09-26 -> 2026-12-29
+  NEM         2580 velas  2016-09-26 -> 2026-12-30
   NEM.BA      2507 velas  2016-09-27 -> 2026-12-30
-  NFLX        2579 velas  2016-09-26 -> 2026-12-29
+  NFLX        2580 velas  2016-09-26 -> 2026-12-30
   NFLX.BA     1662 velas  2020-03-12 -> 2026-12-30
-  NIO         2085 velas  2018-09-12 -> 2026-12-29
+  NIO         2086 velas  2018-09-12 -> 2026-12-30
   NIO.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  NKE         2579 velas  2016-09-26 -> 2026-12-29
+  NKE         2580 velas  2016-09-26 -> 2026-12-30
   NKE.BA      2507 velas  2016-09-26 -> 2026-12-30
-  NOW         2579 velas  2016-09-26 -> 2026-12-29
+  NOW         2580 velas  2016-09-26 -> 2026-12-30
   NOW.BA       393 velas  2025-05-19 -> 2026-12-30
-  NTES        2579 velas  2016-09-26 -> 2026-12-29
+  NTES        2580 velas  2016-09-26 -> 2026-12-30
   NTES.BA       61 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  NU          1268 velas  2021-12-09 -> 2026-12-29
+  NU          1269 velas  2021-12-09 -> 2026-12-30
   NU.BA        678 velas  2024-03-19 -> 2026-12-30
-  NUE         2579 velas  2016-09-26 -> 2026-12-29
+  NUE         2580 velas  2016-09-26 -> 2026-12-30
   NUE.BA      2507 velas  2016-09-27 -> 2026-12-30
-  NVDA        2579 velas  2016-09-26 -> 2026-12-29
+  NVDA        2580 velas  2016-09-26 -> 2026-12-30
   NVDA.BA     1662 velas  2020-03-12 -> 2026-12-30
-  NVO         2579 velas  2016-09-26 -> 2026-12-29
+  NVO         2580 velas  2016-09-26 -> 2026-12-30
   NVO.BA       150 velas  2026-05-21 -> 2026-12-30  <-- revisar
-  NVS         2579 velas  2016-09-26 -> 2026-12-29
+  NVS         2580 velas  2016-09-26 -> 2026-12-30
   NVS.BA      2506 velas  2016-09-27 -> 2026-12-30
-  ORCL        2579 velas  2016-09-26 -> 2026-12-29
+  ORCL        2580 velas  2016-09-26 -> 2026-12-30
   ORCL.BA     2508 velas  2016-09-26 -> 2026-12-30
-  OXY         2579 velas  2016-09-26 -> 2026-12-29
+  OXY         2580 velas  2016-09-26 -> 2026-12-30
   OXY.BA      1081 velas  2022-07-26 -> 2026-12-30
-  PAAS        2579 velas  2016-09-26 -> 2026-12-29
+  PAAS        2580 velas  2016-09-26 -> 2026-12-30
   PAAS.BA     1426 velas  2021-03-08 -> 2026-12-30
-  PAGS        2245 velas  2018-01-24 -> 2026-12-29
+  PAGS        2246 velas  2018-01-24 -> 2026-12-30
   PAGS.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  PANW        2579 velas  2016-09-26 -> 2026-12-29
+  PANW        2580 velas  2016-09-26 -> 2026-12-30
   PANW.BA     1076 velas  2022-08-01 -> 2026-12-30
-  PBR         2579 velas  2016-09-26 -> 2026-12-29
+  PBR         2580 velas  2016-09-26 -> 2026-12-30
   PBR.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  PDD         2118 velas  2018-07-26 -> 2026-12-29
+  PDD         2119 velas  2018-07-26 -> 2026-12-30
   PDD.BA       397 velas  2025-05-19 -> 2026-12-30
-  PEP         2579 velas  2016-09-26 -> 2026-12-29
+  PEP         2580 velas  2016-09-26 -> 2026-12-30
   PEP.BA      2507 velas  2016-09-26 -> 2026-12-30
-  PFE         2579 velas  2016-09-26 -> 2026-12-29
+  PFE         2580 velas  2016-09-26 -> 2026-12-30
   PFE.BA      2507 velas  2016-09-26 -> 2026-12-30
-  PG          2579 velas  2016-09-26 -> 2026-12-29
+  PG          2580 velas  2016-09-26 -> 2026-12-30
   PG.BA       2508 velas  2016-09-26 -> 2026-12-30
-  PINS        1935 velas  2019-04-18 -> 2026-12-29
+  PINS        1936 velas  2019-04-18 -> 2026-12-30
   PINS.BA      573 velas  2024-05-13 -> 2026-12-30
-  PLTR        1569 velas  2020-09-30 -> 2026-12-29
+  PLTR        1570 velas  2020-09-30 -> 2026-12-30
   PLTR.BA      675 velas  2024-03-19 -> 2026-12-30
-  PM          2579 velas  2016-09-26 -> 2026-12-29
+  PM          2580 velas  2016-09-26 -> 2026-12-30
   PM.BA        640 velas  2024-04-15 -> 2026-12-30
-  PYPL        2579 velas  2016-09-26 -> 2026-12-29
+  PYPL        2580 velas  2016-09-26 -> 2026-12-30
   PYPL.BA     1889 velas  2019-04-08 -> 2026-12-30
-  QCOM        2579 velas  2016-09-26 -> 2026-12-29
+  QCOM        2580 velas  2016-09-26 -> 2026-12-30
   QCOM.BA     2507 velas  2016-09-26 -> 2026-12-30
-  RACE        2579 velas  2016-09-26 -> 2026-12-29
+  RACE        2580 velas  2016-09-26 -> 2026-12-30
   RACE.BA      666 velas  2024-04-10 -> 2026-12-30
-  RBLX        1459 velas  2021-03-10 -> 2026-12-29
+  RBLX        1460 velas  2021-03-10 -> 2026-12-30
   RBLX.BA     1081 velas  2022-07-26 -> 2026-12-30
-  RIO         2579 velas  2016-09-26 -> 2026-12-29
+  RIO         2580 velas  2016-09-26 -> 2026-12-30
   RIO.BA      2507 velas  2016-09-27 -> 2026-12-30
   ROKU        2291 velas  2017-09-28 -> 2026-11-09
   ROKU.BA      632 velas  2024-04-10 -> 2026-11-11
-  RTX         2579 velas  2016-09-26 -> 2026-12-29
+  RTX         2580 velas  2016-09-26 -> 2026-12-30
   RTX.BA      2507 velas  2016-09-27 -> 2026-12-30
-  SAP         2579 velas  2016-09-26 -> 2026-12-29
+  SAP         2580 velas  2016-09-26 -> 2026-12-30
   SAP.BA      2507 velas  2016-09-27 -> 2026-12-30
-  SBUX        2579 velas  2016-09-26 -> 2026-12-29
+  SBUX        2580 velas  2016-09-26 -> 2026-12-30
   SBUX.BA     2507 velas  2016-09-27 -> 2026-12-30
-  SCCO        2579 velas  2016-09-26 -> 2026-12-29
+  SCCO        2580 velas  2016-09-26 -> 2026-12-30
   SCCO.BA     2507 velas  2016-09-27 -> 2026-12-30
-  SCHW        2579 velas  2016-09-26 -> 2026-12-29
+  SCHW        2580 velas  2016-09-26 -> 2026-12-30
   SCHW.BA        1 velas  2025-07-28 -> 2025-07-28  <-- revisar
-  SE          2309 velas  2017-10-20 -> 2026-12-29
+  SE          2310 velas  2017-10-20 -> 2026-12-30
   SE.BA         62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  SHEL        2579 velas  2016-09-26 -> 2026-12-29
+  SHEL        2580 velas  2016-09-26 -> 2026-12-30
   SHEL.BA     2507 velas  2016-09-27 -> 2026-12-30
-  SHOP        2579 velas  2016-09-26 -> 2026-12-29
+  SHOP        2580 velas  2016-09-26 -> 2026-12-30
   SHOP.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  SLB         2579 velas  2016-09-26 -> 2026-12-29
+  SLB         2580 velas  2016-09-26 -> 2026-12-30
   SLB.BA      2507 velas  2016-09-27 -> 2026-12-30
-  SNAP        2471 velas  2017-03-02 -> 2026-12-29
+  SNAP        2472 velas  2017-03-02 -> 2026-12-30
   SNAP.BA     1687 velas  2020-02-04 -> 2026-12-30
-  SNOW        1579 velas  2020-09-16 -> 2026-12-29
+  SNOW        1580 velas  2020-09-16 -> 2026-12-30
   SNOW.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  SONY        2579 velas  2016-09-26 -> 2026-12-29
+  SONY        2580 velas  2016-09-26 -> 2026-12-30
   SONY.BA     2507 velas  2016-09-27 -> 2026-12-30
-  SPGI        2579 velas  2016-09-26 -> 2026-12-29
+  SPGI        2580 velas  2016-09-26 -> 2026-12-30
   SPGI.BA      921 velas  2023-03-14 -> 2026-12-30
-  SPOT        2198 velas  2018-04-03 -> 2026-12-29
+  SPOT        2199 velas  2018-04-03 -> 2026-12-30
   SPOT.BA     1418 velas  2021-03-09 -> 2026-12-30
-  SPY         2579 velas  2016-09-26 -> 2026-12-29
+  SPY         2580 velas  2016-09-26 -> 2026-12-30
   SPY.BA      1190 velas  2022-01-18 -> 2026-12-30
-  STNE        2054 velas  2018-10-25 -> 2026-12-29
+  STNE        2055 velas  2018-10-25 -> 2026-12-30
   STNE.BA      674 velas  2024-03-19 -> 2026-12-30
-  T           2579 velas  2016-09-26 -> 2026-12-29
+  T           2580 velas  2016-09-26 -> 2026-12-30
   T.BA        2507 velas  2016-09-27 -> 2026-12-30
-  TEN         2579 velas  2016-09-26 -> 2026-12-29
+  TEN         2580 velas  2016-09-26 -> 2026-12-30
   TEN.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  TGT         2579 velas  2016-09-26 -> 2026-12-29
+  TGT         2580 velas  2016-09-26 -> 2026-12-30
   TGT.BA      1637 velas  2020-04-23 -> 2026-12-30
-  TM          2579 velas  2016-09-26 -> 2026-12-29
+  TM          2580 velas  2016-09-26 -> 2026-12-30
   TM.BA       2507 velas  2016-09-27 -> 2026-12-30
-  TMO         2579 velas  2016-09-26 -> 2026-12-29
+  TMO         2580 velas  2016-09-26 -> 2026-12-30
   TMO.BA      1616 velas  2020-05-26 -> 2026-12-30
-  TMUS        2579 velas  2016-09-26 -> 2026-12-29
+  TMUS        2580 velas  2016-09-26 -> 2026-12-30
   TMUS.BA      549 velas  2024-06-10 -> 2026-12-30
-  TSLA        2579 velas  2016-09-26 -> 2026-12-29
+  TSLA        2580 velas  2016-09-26 -> 2026-12-30
   TSLA.BA     1662 velas  2020-03-12 -> 2026-12-30
-  TSM         2579 velas  2016-09-26 -> 2026-12-29
+  TSM         2580 velas  2016-09-26 -> 2026-12-30
   TSM.BA      2508 velas  2016-09-26 -> 2026-12-30
-  TTE         2579 velas  2016-09-26 -> 2026-12-29
+  TTE         2580 velas  2016-09-26 -> 2026-12-30
   TTE.BA      2506 velas  2016-09-27 -> 2026-12-30
-  TXN         2579 velas  2016-09-26 -> 2026-12-29
+  TXN         2580 velas  2016-09-26 -> 2026-12-30
   TXN.BA      2507 velas  2016-09-27 -> 2026-12-30
-  TXR           51 velas  2016-11-28 -> 2026-12-29  <-- revisar
+  TXR           52 velas  2016-11-28 -> 2026-12-30  <-- revisar
   TXR.BA      2507 velas  2016-09-27 -> 2026-12-30
-  UAL         2579 velas  2016-09-26 -> 2026-12-29
+  UAL         2580 velas  2016-09-26 -> 2026-12-30
   UAL.BA      1066 velas  2022-07-26 -> 2026-12-30
-  UBER        1920 velas  2019-05-10 -> 2026-12-29
+  UBER        1921 velas  2019-05-10 -> 2026-12-30
   UBER.BA     1080 velas  2022-07-26 -> 2026-12-30
-  UNH         2579 velas  2016-09-26 -> 2026-12-29
+  UNH         2580 velas  2016-09-26 -> 2026-12-30
   UNH.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  UNP         2579 velas  2016-09-26 -> 2026-12-29
+  UNP         2580 velas  2016-09-26 -> 2026-12-30
   UNP.BA        62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  UPST        1515 velas  2020-12-16 -> 2026-12-29
+  UPST        1516 velas  2020-12-16 -> 2026-12-30
   UPST.BA     1081 velas  2022-07-26 -> 2026-12-30
-  USB         2579 velas  2016-09-26 -> 2026-12-29
+  USB         2580 velas  2016-09-26 -> 2026-12-30
   USB.BA      2505 velas  2016-09-27 -> 2026-12-30
-  V           2579 velas  2016-09-26 -> 2026-12-29
+  V           2580 velas  2016-09-26 -> 2026-12-30
   V.BA        1587 velas  2020-07-07 -> 2026-12-30
-  VALE        2579 velas  2016-09-26 -> 2026-12-29
+  VALE        2580 velas  2016-09-26 -> 2026-12-30
   VALE.BA     2507 velas  2016-09-26 -> 2026-12-30
-  VIST        1867 velas  2019-07-26 -> 2026-12-29
+  VIST        1868 velas  2019-07-26 -> 2026-12-30
   VIST.BA       62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  VZ          2579 velas  2016-09-26 -> 2026-12-29
+  VZ          2580 velas  2016-09-26 -> 2026-12-30
   VZ.BA       2507 velas  2016-09-27 -> 2026-12-30
-  WFC         2579 velas  2016-09-26 -> 2026-12-29
+  WFC         2580 velas  2016-09-26 -> 2026-12-30
   WFC.BA      2507 velas  2016-09-27 -> 2026-12-30
-  WMT         2579 velas  2016-09-26 -> 2026-12-29
+  WMT         2580 velas  2016-09-26 -> 2026-12-30
   WMT.BA      2507 velas  2016-09-26 -> 2026-12-30
-  XOM         2579 velas  2016-09-26 -> 2026-12-29
+  XOM         2580 velas  2016-09-26 -> 2026-12-30
   XOM.BA      2508 velas  2016-09-26 -> 2026-12-30
-  XP          1771 velas  2019-12-11 -> 2026-12-29
+  XP          1772 velas  2019-12-11 -> 2026-12-30
   XP.BA         62 velas  2026-09-24 -> 2026-12-30  <-- revisar
-  XPEV        1592 velas  2020-08-27 -> 2026-12-29
+  XPEV        1593 velas  2020-08-27 -> 2026-12-30
   XPEV.BA      397 velas  2025-05-19 -> 2026-12-30
-  ZM          1935 velas  2019-04-18 -> 2026-12-29
+  ZM          1936 velas  2019-04-18 -> 2026-12-30
   ZM.BA         62 velas  2026-09-24 -> 2026-12-30  <-- revisar
 
 === 2a. Paper trading swing ===
-  2026-12-29: {'MANTENER': 4, 'NO_OPERAR': 46} · cartera USD 9,899.91
+  2026-12-30: {'MANTENER': 4, 'NO_OPERAR': 46} · cartera USD 9,846.63
 Paper trading actualizado.
 
 === 2b. Paper trading momentum ===
-  2026-12-29: seguimiento · cartera USD 9,526.55 · posiciones 5
+  2026-12-30: seguimiento · cartera USD 9,671.85 · posiciones 5
 Momentum: paper trading actualizado.
 
 === 3a. Backtest y calibración swing ===
 # Backtest – v4.1-retroceso-4R
 
-Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
+Período: 2017-07-13 → 2026-12-30 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
 
 ## Configuración actual
 
@@ -780,12 +780,12 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | perdida_prom_R | -0.98 |
 | profit_factor | 1.31 |
 | dias_prom_en_posicion | 14.20 |
-| retorno_total | 146.0% |
-| retorno_anual (CAGR) | 10.0% |
+| retorno_total | 145.1% |
+| retorno_anual (CAGR) | 9.9% |
 | max_drawdown | -23.1% |
 | retorno/caida (MAR) | 0.43 |
 | exposicion_prom | 69.6% |
-| spy_retorno_anual | 14.1% |
+| spy_retorno_anual | 14.0% |
 | spy_max_drawdown | -33.7% |
 
 ## Retorno por año
@@ -801,15 +801,15 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 6.2% | 8.8% |
+| 2026 | 5.8% | 7.8% |
 
 ## Variantes de riesgo por operación
 
 | Variante | operaciones | win_rate | r_promedio (expectancy) | retorno_anual (CAGR) | max_drawdown | exposicion_prom |
 |---|---|---|---|---|---|---|
-| efectivo en SPY: sí | 637 | 45.1% | 0.17 | 7.8% | -40.8% | 69.6% |
+| efectivo en SPY: sí | 637 | 45.1% | 0.17 | 7.7% | -40.8% | 69.6% |
 | riesgo 0.5% | 639 | 45.1% | 0.17 | 5.6% | -12.5% | 40.1% |
-| riesgo 1.0% | 637 | 45.1% | 0.17 | 10.0% | -23.1% | 69.6% |
+| riesgo 1.0% | 637 | 45.1% | 0.17 | 9.9% | -23.1% | 69.6% |
 
 === Calibración ===
 # Calibración de parámetros
@@ -824,16 +824,16 @@ Configuración actual: entrada=retroceso, objetivo_r=4.0, max_dias_en_posicion=2
 
 | entrada    |   objetivo_r |   max_dias_en_posicion | filtro_mercado   |   in_operaciones |   in_r_promedio (expectancy) | in_retorno_anual (CAGR)   | in_max_drawdown   |   in_retorno/caida (MAR) |   out_r_promedio (expectancy) | out_retorno_anual (CAGR)   | out_max_drawdown   |   out_retorno/caida (MAR) | out_spy_retorno_anual   |
 |:-----------|-------------:|-----------------------:|:-----------------|-----------------:|-----------------------------:|:--------------------------|:------------------|-------------------------:|------------------------------:|:---------------------------|:-------------------|--------------------------:|:------------------------|
-| ruptura_20 |            5 |                     20 | sí               |              345 |                         0.2  | 8.4%                      | -18.3%            |                     0.46 |                          0.14 | 9.9%                       | -18.4%             |                      0.54 | 19.4%                   |
-| ruptura_55 |            3 |                     40 | no               |              290 |                         0.22 | 8.2%                      | -19.1%            |                     0.43 |                          0.07 | 3.4%                       | -20.6%             |                      0.17 | 19.4%                   |
-| ruptura_55 |            5 |                     40 | no               |              259 |                         0.21 | 8.0%                      | -18.9%            |                     0.43 |                          0.17 | 6.7%                       | -21.7%             |                      0.31 | 19.4%                   |
-| ruptura_55 |            5 |                     40 | sí               |              230 |                         0.22 | 8.2%                      | -20.6%            |                     0.4  |                          0.1  | 3.2%                       | -21.7%             |                      0.15 | 19.4%                   |
-| retroceso  |            3 |                     40 | no               |              272 |                         0.22 | 8.3%                      | -21.3%            |                     0.39 |                          0.14 | 8.3%                       | -18.4%             |                      0.45 | 19.4%                   |
-| ruptura_20 |            5 |                     40 | no               |              275 |                         0.29 | 10.6%                     | -27.3%            |                     0.39 |                          0.25 | 8.9%                       | -22.4%             |                      0.4  | 19.4%                   |
-| ruptura_55 |            5 |                     20 | sí               |              326 |                         0.17 | 6.9%                      | -19.1%            |                     0.36 |                          0.06 | 4.3%                       | -17.5%             |                      0.25 | 19.4%                   |
-| retroceso  |            5 |                     40 | no               |              250 |                         0.22 | 7.9%                      | -22.3%            |                     0.35 |                          0.19 | 7.6%                       | -17.1%             |                      0.45 | 19.4%                   |
-| ruptura_55 |            3 |                     40 | sí               |              263 |                         0.22 | 8.1%                      | -23.6%            |                     0.34 |                          0.11 | 5.4%                       | -19.1%             |                      0.28 | 19.4%                   |
-| retroceso  |            3 |                     40 | sí               |              218 |                         0.22 | 6.7%                      | -19.5%            |                     0.34 |                          0.13 | 7.0%                       | -16.0%             |                      0.44 | 19.4%                   |
+| ruptura_20 |            5 |                     20 | sí               |              345 |                         0.2  | 8.4%                      | -18.3%            |                     0.46 |                          0.14 | 9.9%                       | -18.4%             |                      0.54 | 19.1%                   |
+| ruptura_55 |            3 |                     40 | no               |              290 |                         0.22 | 8.2%                      | -19.1%            |                     0.43 |                          0.07 | 3.5%                       | -20.6%             |                      0.17 | 19.1%                   |
+| ruptura_55 |            5 |                     40 | no               |              259 |                         0.21 | 8.0%                      | -18.9%            |                     0.43 |                          0.17 | 6.8%                       | -21.7%             |                      0.31 | 19.1%                   |
+| ruptura_55 |            5 |                     40 | sí               |              230 |                         0.22 | 8.2%                      | -20.6%            |                     0.4  |                          0.1  | 3.2%                       | -21.7%             |                      0.15 | 19.1%                   |
+| retroceso  |            3 |                     40 | no               |              272 |                         0.22 | 8.3%                      | -21.3%            |                     0.39 |                          0.14 | 8.2%                       | -18.4%             |                      0.44 | 19.1%                   |
+| ruptura_20 |            5 |                     40 | no               |              275 |                         0.29 | 10.6%                     | -27.3%            |                     0.39 |                          0.25 | 8.9%                       | -22.4%             |                      0.4  | 19.1%                   |
+| ruptura_55 |            5 |                     20 | sí               |              326 |                         0.17 | 6.9%                      | -19.1%            |                     0.36 |                          0.06 | 4.3%                       | -17.5%             |                      0.25 | 19.1%                   |
+| retroceso  |            5 |                     40 | no               |              250 |                         0.22 | 7.9%                      | -22.3%            |                     0.35 |                          0.18 | 7.5%                       | -17.1%             |                      0.44 | 19.1%                   |
+| ruptura_55 |            3 |                     40 | sí               |              263 |                         0.22 | 8.1%                      | -23.6%            |                     0.34 |                          0.11 | 5.4%                       | -19.1%             |                      0.28 | 19.1%                   |
+| retroceso  |            3 |                     40 | sí               |              218 |                         0.22 | 6.7%                      | -19.5%            |                     0.34 |                          0.13 | 7.0%                       | -16.0%             |                      0.44 | 19.1%                   |
 
 ## Mejor combinación de cada tipo de entrada
 
@@ -841,36 +841,36 @@ Elegida solo con datos dentro de muestra; las columnas 'fuera' muestran cómo le
 
 | Entrada | Parámetros | CAGR dentro | Caída dentro | CAGR fuera | Caída fuera | SPY fuera |
 |---|---|---|---|---|---|---|
-| ruptura_20 | objetivo_r=5.0, max_dias_en_posicion=20, filtro_mercado=sí | 8.4% | -18.3% | 9.9% | -18.4% | 19.4% |
-| ruptura_55 | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.2% | -19.1% | 3.4% | -20.6% | 19.4% |
-| retroceso | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.3% | -21.3% | 8.3% | -18.4% | 19.4% |
+| ruptura_20 | objetivo_r=5.0, max_dias_en_posicion=20, filtro_mercado=sí | 8.4% | -18.3% | 9.9% | -18.4% | 19.1% |
+| ruptura_55 | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.2% | -19.1% | 3.5% | -20.6% | 19.1% |
+| retroceso | objetivo_r=3.0, max_dias_en_posicion=40, filtro_mercado=no | 8.3% | -21.3% | 8.2% | -18.4% | 19.1% |
 
-Correlación de ranking dentro vs fuera de muestra (Spearman): **-0.02** (cerca de 1 = los parámetros que funcionaron antes siguieron funcionando después).
+Correlación de ranking dentro vs fuera de muestra (Spearman): **-0.01** (cerca de 1 = los parámetros que funcionaron antes siguieron funcionando después).
 
 === 3b. Backtest y calibración momentum ===
 # Momentum (m4-ampliado-top5-mensual-tope25) – booms del momento
 
-Período: 2017-10-06 → 2026-12-29 · 183 acciones · Parámetros: puntaje=mix, top_n=5, rebalanceo_dias=21, buffer=5, max_por_sector=3, filtro_mercado=False
+Período: 2017-10-06 → 2026-12-30 · 183 acciones · Parámetros: puntaje=mix, top_n=5, rebalanceo_dias=21, buffer=5, max_por_sector=3, filtro_mercado=False
 
 ## Resultado
 
 | Métrica | Valor |
 |---|---|
-| retorno_anual (CAGR) | 41.0% |
+| retorno_anual (CAGR) | 41.2% |
 | max_drawdown | -51.7% |
-| retorno/caida (MAR) | 0.79 |
-| retorno_total | 2286.8% |
-| compras_por_anio | 21.24 |
+| retorno/caida (MAR) | 0.80 |
+| retorno_total | 2317.8% |
+| compras_por_anio | 21.23 |
 | aciertos | 56.9% |
 | retorno_prom_por_posicion | 30.6% |
 | dias_prom_en_posicion | 62.32 |
-| rotacion_anual | 8.00 |
+| rotacion_anual | 7.99 |
 | pct_en_acciones | 99.4% |
 | pct_en_spy | 0.6% |
-| spy_retorno_anual | 13.9% |
+| spy_retorno_anual | 13.8% |
 | spy_max_drawdown | -33.7% |
 
-**Referencia:** las mismas 183 acciones en partes iguales rindieron 19.0% anual (caída máx. -35.3%). La diferencia contra SPY es en gran parte por haber elegido la lista hoy; la ventaja real de la estrategia se mide contra esta referencia.
+**Referencia:** las mismas 183 acciones en partes iguales rindieron 18.9% anual (caída máx. -35.3%). La diferencia contra SPY es en gran parte por haber elegido la lista hoy; la ventaja real de la estrategia se mide contra esta referencia.
 
 ## Retorno por año
 
@@ -885,7 +885,7 @@ Período: 2017-10-06 → 2026-12-29 · 183 acciones · Parámetros: puntaje=mix,
 | 2023 | 20.9% | 37.0% | 26.2% |
 | 2024 | 71.3% | 20.5% | 24.9% |
 | 2025 | 66.6% | 27.5% | 17.7% |
-| 2026 | 91.7% | 15.9% | 8.8% |
+| 2026 | 94.2% | 15.0% | 7.8% |
 
 ## Qué acciones aportaron (posiciones cerradas)
 
@@ -910,7 +910,7 @@ Misma configuración. 'Ampliado' = 183 acciones con CEDEAR en BYMA y liquidez su
 |---|---|---|---|---|---|---|
 
 === 3c. Setups de swing (screener) ===
-# Setups de swing trading · 2026-12-29
+# Setups de swing trading · 2026-12-30
 
 Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 
@@ -932,16 +932,16 @@ Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 | Máximo de 52 semanas | después | 5252 | 0.54% | 0.38% | 53% | +0.10% | 48% |
 
 === 4. CEDEARs en pesos ===
-CCL implícito (mediana de 178 CEDEARs): 1,727.82
+CCL implícito (mediana de 177 CEDEARs): 1,744.09
 estado
-normal                                145
-caro                                   19
-barato                                 14
-ratio o precio a revisar                5
+normal                                174
+ratio o precio a revisar                6
+caro                                    2
 precio en pesos viejo (2026-08-03)      1
+barato                                  1
 precio en pesos viejo (2026-11-11)      1
 precio en pesos viejo (2025-07-28)      1
-A revisar: BA-C (ratio o precio a revisar), BKR (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar), TXR (ratio o precio a revisar)
+A revisar: BA-C (ratio o precio a revisar), DISN (ratio o precio a revisar), BKR (ratio o precio a revisar), EA (precio en pesos viejo (2026-08-03)), GLW (ratio o precio a revisar), ROKU (precio en pesos viejo (2026-11-11)), SCHW (precio en pesos viejo (2025-07-28)), TEN (ratio o precio a revisar), TXR (ratio o precio a revisar)
 
 === 4b. Tesis de inversión y revisión semanal ===
 Tesis: 0 nuevas · 77 en total (8 abiertas, 24 cerradas)

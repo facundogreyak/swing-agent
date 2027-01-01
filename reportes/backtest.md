@@ -1,6 +1,6 @@
 # Backtest – v4.1-retroceso-4R
 
-Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
+Período: 2017-07-13 → 2026-12-30 · Tickers con datos: 50 de 50 · Capital inicial: USD 10,000
 
 ## Configuración actual
 
@@ -13,12 +13,12 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | perdida_prom_R | -0.98 |
 | profit_factor | 1.31 |
 | dias_prom_en_posicion | 14.20 |
-| retorno_total | 146.0% |
-| retorno_anual (CAGR) | 10.0% |
+| retorno_total | 145.1% |
+| retorno_anual (CAGR) | 9.9% |
 | max_drawdown | -23.1% |
 | retorno/caida (MAR) | 0.43 |
 | exposicion_prom | 69.6% |
-| spy_retorno_anual | 14.1% |
+| spy_retorno_anual | 14.0% |
 | spy_max_drawdown | -33.7% |
 
 ## Retorno por año
@@ -34,22 +34,22 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | 2023 | 7.6% | 26.2% |
 | 2024 | 22.3% | 24.9% |
 | 2025 | 16.8% | 17.7% |
-| 2026 | 6.2% | 8.8% |
+| 2026 | 5.8% | 7.8% |
 
 ## Variantes de riesgo por operación
 
 | Variante | operaciones | win_rate | r_promedio (expectancy) | retorno_anual (CAGR) | max_drawdown | exposicion_prom |
 |---|---|---|---|---|---|---|
-| efectivo en SPY: sí | 637 | 45.1% | 0.17 | 7.8% | -40.8% | 69.6% |
+| efectivo en SPY: sí | 637 | 45.1% | 0.17 | 7.7% | -40.8% | 69.6% |
 | riesgo 0.5% | 639 | 45.1% | 0.17 | 5.6% | -12.5% | 40.1% |
-| riesgo 1.0% | 637 | 45.1% | 0.17 | 10.0% | -23.1% | 69.6% |
-| riesgo 2.0% | 620 | 43.7% | 0.18 | 10.6% | -30.1% | 78.5% |
+| riesgo 1.0% | 637 | 45.1% | 0.17 | 9.9% | -23.1% | 69.6% |
+| riesgo 2.0% | 620 | 43.7% | 0.17 | 10.6% | -30.1% | 78.5% |
 
 ## Resultado por motivo de salida
 
 | Motivo | Operaciones | R promedio |
 |---|---|---|
-| FIN PERÍODO | 3 | 0.97 |
+| FIN PERÍODO | 3 | 0.85 |
 | OBJETIVO | 15 | 3.93 |
 | OBJETIVO (gap) | 7 | 4.68 |
 | STOP | 213 | -1.07 |
@@ -63,10 +63,10 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | China | 12 | 42% | 0.38 | 955 |
 | Consumo | 131 | 38% | 0.04 | -1,007 |
 | Energía / Industria | 63 | 41% | 0.11 | 1,497 |
-| Financieras | 86 | 48% | 0.16 | 2,121 |
+| Financieras | 86 | 48% | 0.16 | 2,126 |
 | Latam / Brasil | 86 | 43% | 0.17 | 1,363 |
-| Salud | 71 | 55% | 0.29 | 2,765 |
-| Tecnología | 188 | 47% | 0.22 | 6,879 |
+| Salud | 71 | 55% | 0.29 | 2,730 |
+| Tecnología | 188 | 47% | 0.22 | 6,823 |
 
 ## Últimas 10 operaciones
 
@@ -79,6 +79,6 @@ Período: 2017-07-13 → 2026-12-29 · Tickers con datos: 50 de 50 · Capital in
 | MSFT     | Tecnología          | 2026-12-08      |          461.89  |       431.363  |   584      |     8.0326 | 2026-12-14     |         431.363 | STOP            |      4 |   -255.98 |        -1.04 |
 | MRK      | Salud               | 2026-11-23      |          134.63  |       125.613  |   170.7    |    26.663  | 2026-12-22     |         136.19  | TIEMPO          |     20 |     30.76 |         0.13 |
 | PYPL     | Tecnología          | 2026-11-25      |           55.44  |        52.1366 |    68.6534 |    72.2876 | 2026-12-24     |          57.17  | TIEMPO          |     20 |    112.85 |         0.47 |
-| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-29     |         259.8   | FIN PERÍODO     |     10 |     56.25 |         0.24 |
-| BRK-B    | Financieras         | 2026-12-17      |          556.23  |       539.121  |   624.667  |    10.6834 | 2026-12-29     |         590.88  | FIN PERÍODO     |      7 |    351.8  |         1.92 |
-| AAPL     | Tecnología          | 2026-12-18      |          331.72  |       317.627  |   388.091  |    16.3292 | 2026-12-29     |         343.4   | FIN PERÍODO     |      6 |    174.19 |         0.76 |
+| JNJ      | Salud               | 2026-12-14      |          256.06  |       243.481  |   306.376  |    18.9629 | 2026-12-30     |         257.93  | FIN PERÍODO     |     11 |     20.84 |         0.09 |
+| BRK-B    | Financieras         | 2026-12-17      |          556.23  |       539.121  |   624.667  |    10.6834 | 2026-12-30     |         591.36  | FIN PERÍODO     |      8 |    356.92 |         1.95 |
+| AAPL     | Tecnología          | 2026-12-18      |          331.72  |       317.627  |   388.091  |    16.3292 | 2026-12-30     |         339.98  | FIN PERÍODO     |      7 |    118.43 |         0.51 |
