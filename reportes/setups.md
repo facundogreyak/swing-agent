@@ -1,4 +1,4 @@
-# Setups de swing trading · 2026-12-30
+# Setups de swing trading · 2026-12-31
 
 Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 
@@ -6,9 +6,9 @@ Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 
 | Setup | Período | Señales | Retorno prom. | Mediana | Aciertos | vs SPY | Le gana a SPY |
 |---|---|---|---|---|---|---|---|
-| Trend Template (Minervini) | todo | 5756 | 0.62% | 0.68% | 55% | +0.22% | 51% |
+| Trend Template (Minervini) | todo | 5761 | 0.62% | 0.68% | 55% | +0.22% | 51% |
 | Trend Template (Minervini) | antes | 3007 | 0.63% | 0.82% | 56% | +0.35% | 51% |
-| Trend Template (Minervini) | después | 2749 | 0.61% | 0.51% | 53% | +0.07% | 50% |
+| Trend Template (Minervini) | después | 2754 | 0.62% | 0.51% | 53% | +0.07% | 50% |
 | Breakout (Qullamaggie) | todo | 468 | 0.93% | 0.63% | 53% | +0.17% | 47% |
 | Breakout (Qullamaggie) | antes | 261 | 2.25% | 1.24% | 57% | +1.35% | 51% |
 | Breakout (Qullamaggie) | después | 207 | -0.73% | -0.38% | 47% | -1.32% | 41% |
@@ -18,36 +18,36 @@ Universo: 183 acciones. Entrada en la apertura siguiente a la señal.
 | Máximo de 52 semanas | todo | 12271 | 0.49% | 0.43% | 54% | +0.18% | 49% |
 | Máximo de 52 semanas | antes | 7019 | 0.45% | 0.47% | 54% | +0.25% | 50% |
 | Máximo de 52 semanas | después | 5252 | 0.54% | 0.38% | 53% | +0.10% | 48% |
-| RS Rating ≥ 90 | todo | 2718 | 0.54% | 0.43% | 52% | +0.05% | 50% |
+| RS Rating ≥ 90 | todo | 2720 | 0.54% | 0.44% | 52% | +0.05% | 50% |
 | RS Rating ≥ 90 | antes | 1479 | 0.44% | 0.60% | 54% | +0.08% | 50% |
-| RS Rating ≥ 90 | después | 1239 | 0.66% | 0.17% | 51% | +0.01% | 49% |
+| RS Rating ≥ 90 | después | 1241 | 0.67% | 0.19% | 51% | +0.01% | 49% |
 
-## Hoy: 35 acciones cumplen algún setup
+## Hoy: 34 acciones cumplen algún setup
 
-| ticker   | sector               | setups                       | nuevos_hoy   |   rs |         r21 |        r63 |         adr |   dist_max52 |
-|:---------|:---------------------|:-----------------------------|:-------------|-----:|------------:|-----------:|------------:|-------------:|
-| PLTR     | Tecnología           | trend_template,max_52s,rs_90 | max_52s      |   92 | 0.264446    |  0.138305  |   0.0361526 |   0          |
-| MRNA     | Salud                | trend_template,rs_90         |              |   99 | 0.0659557   |  0.349535  |   0.0728093 |  -0.0339033  |
-| CRWD     | Tecnología           | trend_template,rs_90         |              |   98 | 0.156691    |  0.0277621 |   0.0506356 |  -0.0242415  |
-| PANW     | Tecnología           | trend_template,rs_90         |              |   98 | 0.294485    |  0.316151  |   0.0446421 |   0          |
-| ANET     | Tecnología           | trend_template,rs_90         |              |   97 | 0.280624    |  0.145636  |   0.0414811 |  -0.00617835 |
-| DOCU     | Tecnología           | trend_template,rs_90         |              |   95 | 0.0664512   |  0.228444  |   0.0391343 |  -0.07064    |
-| TEN      | Energía / Industria  | trend_template,rs_90         |              |   95 | 0.0627133   |  0.0543915 |   0.0366203 |  -0.116667   |
-| NUE      | Materiales / Minería | trend_template,rs_90         |              |   94 | 0.0744775   |  0.189946  |   0.0315574 |  -0.0200811  |
-| ADP      | Tecnología           | trend_template,rs_90         |              |   93 | 0.0201485   |  0.245873  |   0.0184559 |   0          |
-| HPQ      | Tecnología           | trend_template,rs_90         |              |   93 | 0.0440313   |  0.0233375 |   0.0404867 |  -0.0978016  |
-| V        | Financieras          | trend_template,rs_90         | rs_90        |   91 | 0.0334927   |  0.233156  |   0.01469   |  -0.00961091 |
-| DIS      | Consumo              | trend_template,rs_90         |              |   91 | 0.0487597   |  0.285605  |   0.0159716 |  -0.0103471  |
-| CAH      | Salud                | trend_template,rs_90         | rs_90        |   90 | 0.00758522  |  0.274596  |   0.0160891 |  -0.00320593 |
-| RBLX     | Comunicación         | rs_90                        |              |   97 | 0.394426    |  0.865707  |   0.0471638 |  -0.0942942  |
-| CSCO     | Tecnología           | rs_90                        |              |   96 | 0.39998     |  0.281358  |   0.0373861 |   0          |
-| DELL     | Tecnología           | rs_90                        |              |   96 | 0.0942752   | -0.331983  |   0.0496552 |  -0.389259   |
-| AMD      | Tecnología           | rs_90                        |              |   94 | 0.105825    | -0.226739  |   0.0519328 |  -0.271581   |
-| ROKU     | Comunicación         | trend_template               |              |   89 | 0           |  0.0541109 | nan         |  -0.0138232  |
-| AMGN     | Salud                | trend_template               |              |   88 | 0.0136543   |  0.121895  |   0.0192168 |  -0.0256722  |
-| MA       | Financieras          | trend_template               |              |   87 | 0.0192085   |  0.226758  |   0.0149387 |  -0.0130855  |
-| SHOP     | Tecnología           | trend_template               |              |   87 | 0.286424    |  0.187188  |   0.048883  |  -0.0218346  |
-| TMO      | Salud                | trend_template               |              |   86 | 0.0536269   |  0.0736834 |   0.0242771 |  -0.00666079 |
-| ABNB     | Consumo              | trend_template               |              |   85 | 0.0202123   |  0.131093  |   0.0234669 |  -0.0461417  |
-| HMC      | Consumo              | trend_template               |              |   84 | 0.0499409   |  0.124367  |   0.0129704 |  -0.0201324  |
-| SPOT     | Comunicación         | trend_template               |              |   84 | 0.000530105 |  0.278017  |   0.025211  |  -0.0392991  |
+| ticker   | sector               | setups               | nuevos_hoy   |   rs |         r21 |         r63 |         adr |   dist_max52 |
+|:---------|:---------------------|:---------------------|:-------------|-----:|------------:|------------:|------------:|-------------:|
+| MRNA     | Salud                | trend_template,rs_90 |              |   99 |  0.0690898  |  0.349688   |   0.0711654 |   -0.0520075 |
+| CRWD     | Tecnología           | trend_template,rs_90 |              |   98 |  0.157102   |  0.0130783  |   0.0491711 |   -0.0333141 |
+| PANW     | Tecnología           | trend_template,rs_90 |              |   98 |  0.293282   |  0.29759    |   0.0443026 |   -0.016733  |
+| ANET     | Tecnología           | trend_template,rs_90 |              |   97 |  0.165091   |  0.115067   |   0.0415637 |   -0.0284205 |
+| DOCU     | Tecnología           | trend_template,rs_90 |              |   95 |  0.0616728  |  0.184829   |   0.0378772 |   -0.0690627 |
+| TEN      | Energía / Industria  | trend_template,rs_90 |              |   95 |  0.0520084  |  0.0159248  |   0.0368713 |   -0.117731  |
+| NUE      | Materiales / Minería | trend_template,rs_90 |              |   94 |  0.0191199  |  0.160988   |   0.0301585 |   -0.0327903 |
+| ADP      | Tecnología           | trend_template,rs_90 |              |   93 |  0.0170924  |  0.203819   |   0.0183308 |   -0.0116637 |
+| HPQ      | Tecnología           | trend_template,rs_90 |              |   93 |  0.0422397  | -0.00995339 |   0.0385    |   -0.102875  |
+| DIS      | Consumo              | trend_template,rs_90 |              |   92 |  0.0163384  |  0.313727   |   0.0161405 |   -0.0231159 |
+| PLTR     | Tecnología           | trend_template,rs_90 |              |   91 |  0.166104   |  0.107872   |   0.0368592 |   -0.0111779 |
+| ROKU     | Comunicación         | trend_template,rs_90 | rs_90        |   90 |  0          |  0.0612192  | nan         |   -0.0138232 |
+| RBLX     | Comunicación         | rs_90                |              |   97 |  0.356195   |  0.830232   |   0.0470241 |   -0.0983043 |
+| CSCO     | Tecnología           | rs_90                |              |   96 |  0.320909   |  0.239708   |   0.0381957 |   -0.0223468 |
+| DELL     | Tecnología           | rs_90                |              |   96 |  0.0130025  | -0.339905   |   0.0480339 |   -0.39225   |
+| AMD      | Tecnología           | rs_90                |              |   94 |  0.005758   | -0.242574   |   0.0515917 |   -0.281867  |
+| SNOW     | Tecnología           | rs_90                | rs_90        |   91 |  0.0436407  | -0.0853534  |   0.0496397 |   -0.152051  |
+| AMGN     | Salud                | trend_template       |              |   90 |  0.00792916 |  0.154836   |   0.0182377 |   -0.0309468 |
+| V        | Financieras          | trend_template       |              |   89 |  0.0218133  |  0.206725   |   0.0149246 |   -0.0294361 |
+| CAH      | Salud                | trend_template       |              |   89 |  0.0591473  |  0.221087   |   0.0156243 |   -0.0101815 |
+| SHOP     | Tecnología           | trend_template       |              |   88 |  0.221678   |  0.154403   |   0.048936  |   -0.0437802 |
+| TMO      | Salud                | trend_template       |              |   88 |  0.0641101  |  0.103983   |   0.0226609 |   -0.0127322 |
+| SPOT     | Comunicación         | trend_template       |              |   87 | -0.00180757 |  0.269882   |   0.0247044 |   -0.0375408 |
+| HMC      | Consumo              | trend_template       |              |   86 |  0.0404455  |  0.122707   |   0.0129945 |   -0.0209597 |
+| COP      | Energía / Industria  | trend_template       |              |   85 | -0.00414287 |  0.0972769  |   0.0183101 |   -0.0948517 |
